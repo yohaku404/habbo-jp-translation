@@ -10,7 +10,7 @@
 
 
 # ==========================================================
-# LOGIN, REGISTRATION & ACCOUNT  (270 keys)
+# LOGIN, REGISTRATION & ACCOUNT  (279 keys)
 # ==========================================================
 accountdata.data.available.button=データをダウンロード
 accountdata.data.available.description=アカウントのデータが用意できました。今すぐダウンロードするか、あとから設定画面で受け取れます。
@@ -56,12 +56,16 @@ citizenship.vip.quests.button=スタート！
 citizenship.vip.quests.caption=Habbo HCへようこそ！
 citizenship.vip.quests.info=Habbo HCの7日間無料体験をゲットしたよ！HCクエストに参加して、Habbo HCの特典をチェックしよう！
 citizenship.vip.quests.title=ようこそ！
+client.starting=しばらくお待ちください！Habboを読み込み中です...
+client.starting.revolving=忘れたころに…読み込みが終わるよ.../おもしろいメッセージを読み込み中！少し待ってね。/ポテトもごいっしょにいかがですか？/黄色いアヒルについていこう。/時間なんてただの幻さ。/まだ着かないの？！/そのTシャツ、いいね。/左を見て。右を見て。2回まばたき。はい、できあがり！/あなたのせいじゃない、ぼくのせいなんだ。/しーっ！今考えごとしてるんだ。/ピクセルの世界を読み込み中。
 clientphone.number.collect.input.init.text=クリックして入力
 connection.error.id.desc=ゲームサーバーとの通信で問題が起きました。受け取ったエラー: %id%
 connection.error.id.title=エラー
 connection.login.account.choose=キャラクターを選ぶ
 connection.login.account.info=遊ぶキャラクターをリストから選んでください。
+connection.login.code.prompt=ログインコード
 connection.login.email=メールアドレス
+connection.login.environment.captcha=キャプチャが必要です
 connection.login.environment.choose=国を選んでね！
 connection.login.environment.start=はじめよう！
 connection.login.error.-3.desc=認証に失敗しました
@@ -84,11 +88,14 @@ connection.login.information=HabboのIDとパスワードを入力してくだ�
 connection.login.letsgo=レッツゴー！
 connection.login.logged_out=ログアウトしました（%reasonName% / %reason%）
 connection.login.login=ログイン
+connection.login.missing_avatars=アバターがありません
 connection.login.missing_credentials=Habboネームとパスワードの両方を入力してください。
+connection.login.missing_password=パスワードが必要です
 connection.login.name=Habboネーム
 connection.login.password=パスワード
 connection.login.play=プレイ！
 connection.login.remember_me=次回から入力を省略
+connection.login.ssotoken.info=ウェブブラウザで受け取った情報を貼りつけてください。
 connection.login.title=ログイン
 connection.login.to.environment=接続先
 connection.login.useTicket=SSOチケットを使う
@@ -202,6 +209,8 @@ login.speech.description.2=メールアドレスを入力すると、確認コ�
 login.speech.description.3=確認コードをこのメールアドレスに送りました:
 login.speech.description.4=続けるにはコードを入力してください。
 login.title=ログイン
+network.error.desc=インターネットに接続されているか確認してください。
+network.error.header=おっと、ホテルに接続できませんでした！
 password.banned_user=アカウントが停止されているため、パスワードを変更できません。
 password.forced_change_is_not_allowed=パスワードを更新できませんでした。しばらくしてからもう一度お試しください。
 password.invalid=パスワードが正しくありません。安全性の条件を確認してください。
@@ -498,7 +507,7 @@ welcome.screen.title.navigator=部屋とやりたいことを探す
 welcome.screen.title.questing=Habboホテルへようこそ！
 
 # ==========================================================
-# TOOLBAR, ME MENU & PURSE  (132 keys)
+# TOOLBAR, ME MENU & PURSE  (133 keys)
 # ==========================================================
 friendbar.find.error.text=あとでもう一度お試しください...
 friendbar.find.error.title=友達さがしの部屋に入れませんでした
@@ -609,6 +618,7 @@ toolbar.icon.label.progression=進行状況
 toolbar.icon.label.quests=クエスト
 toolbar.icon.label.roominfo=部屋の詳細
 toolbar.icon.label.stories=ストーリー
+toolbar.icon.label.wired_menu=Wiredメニュー
 toolbar.icon.label.zoom=ズーム
 toolbar.icon.tooltip.catalogue=ショップでポイントとピクセルを使おう！
 toolbar.icon.tooltip.collectibles=コレクション
@@ -1769,7 +1779,7 @@ mannequin.widget.weartext=このコーデを自分のハボに着せますか？
 mannequin.widget.wronggender=このコーデは別の性別向けです。先に性別を変更してください。
 
 # ==========================================================
-# PROFILE, INFOSTAND & RESPECT  (286 keys)
+# PROFILE, INFOSTAND & RESPECT  (287 keys)
 # ==========================================================
 badge_leaderboard.info.achievement_level=アチーブメントレベルが高いプレイヤーです。\nアチーブメントレベルは、その人のアチーブメントバッジのレベルをすべて合計したものです。
 badge_leaderboard.info.rarity.epic=最も多くのエピックバッジを持つプレイヤーです。エピックバッジは10人以下に配布されます。
@@ -2057,6 +2067,7 @@ respect.giving.failed.title=Habboスターズ・コンテスト
 respect.giving.failed.caption=リスペクトできません
 respect.giving.failed.no.audience=Habboスターズ・コンテストの間は、部屋に%users%人以上いるときだけ、リスペクトで投票できます。
 respect.giving.failed.no.stage=Habboスターズ・コンテストの間は、4種類のステージ家具のどれかに乗っている人にだけ、リスペクトで投票できます。
+infostand.button.wired_inspect=調べる
 
 # ==========================================================
 # FRIENDS, MESSENGER & CHAT  (214 keys)
@@ -3559,7 +3570,7 @@ special_items.wf15.title=Wired 15周年
 special_items.wf15.header.title=Wiredが15周年！
 
 # ==========================================================
-# INVENTORY, TRADING & RECYCLER  (364 keys)
+# INVENTORY, TRADING & RECYCLER  (366 keys)
 # ==========================================================
 ducket.limit.notifier.description=ダケットの上限%limit%に達しました。これ以上集めることもできますが、あふれた分の一部はなくなります。ダケットを使えば防げます。
 ducket.limit.notifier.title=ダケットの上限
@@ -3925,6 +3936,8 @@ inventory.furnibyroom.filter.other=ほかの部屋
 inventory.marketplace.confirm_offer.info.emeralds=%furniname%を出品します。このオファーが購入されると、%price%エメラルドを受け取ります。
 inventory.marketplace.result.7=このオファーを受け取るフレンドを選んでね。
 inventory.pets.sendtoholiday.error=ペットを保養所に送れませんでした。
+recycler.broken=マシンがこわれています…\n\nまたあとで来てね！
+recycler.pat_frank=クリックしてフランクをなでる
 
 # ==========================================================
 # PETS, MONSTER PLANTS & BOTS  (696 keys)
@@ -13980,7 +13993,7 @@ camera.zoom.missing.body=部屋がズームされています。写真を撮る�
 camera.zoom.missing.header=カメラは通常のズームでしか使えません。
 
 # ==========================================================
-# WIRED  (1499 keys)
+# WIRED  (1519 keys)
 # ==========================================================
 wired25anivhp.title=ゲームのヒント
 wired_transactions.notification.fail=取引に失敗しました: %reason%
@@ -15481,6 +15494,26 @@ wiredfurni.params.web_api.permissions.bulk_delete.info=/variables/bulk-delete �
 wiredfurni.params.web_api.permissions.bulk_delete.warning.desc=このオプションを有効にするのは危険です。\n"/variables/bulk-delete" エンドポイントを誤って呼び出すと、変数の中身がすべて完全に消去され、元に戻せません。\n\nまずは別の部屋のテスト用変数で、アプリケーションを必ず試してください。
 wiredfurni.web_api.pickup.title=Web APIアドオンを回収
 wiredfurni.web_api.pickup.body=このアドオンを回収してもいいですか？この部屋ではWeb APIが動かなくなり、もう一度置いたときにはキーが変わります。
+wiredfurni.params.variables.availability.20=参照
+wiredfurni.params.variables.idtype.0=ユーザーが作成
+wiredfurni.params.variables.idtype.1=内部
+wiredfurni.params.variables.idtype.2=サブ変数
+wiredfurni.params.variables.idtype.3=スマート変数
+wiredfurni.params.variables.operation.111=次の下位ビット（含む）
+wiredfurni.params.variables.operation.112=次の上位ビット（含む）
+wiredfurni.params.variables.operation.113=前の下位ビット（含む）
+wiredfurni.params.variables.operation.114=前の上位ビット（含む）
+wiredfurni.params.variables.operation.115=ビットを取得
+wiredfurni.params.variables.operation.116=ビットを立てる
+wiredfurni.params.variables.operation.117=ビットをクリア
+wiredfurni.params.variables.operation.118=ビットを反転
+wiredfurni.params.variables.operation.119=次の下位ビット（含まない）
+wiredfurni.params.variables.operation.120=次の上位ビット（含まない）
+wiredfurni.params.variables.operation.121=前の下位ビット（含まない）
+wiredfurni.params.variables.operation.122=前の上位ビット（含まない）
+wiredmenu.error_message.7=この操作ができるのは、この変数の持ち主だけです。
+wiredmenu.variable_overview.delete_all.title=この変数をクリア
+wiredmenu.variable_overview.delete_all.desc=この変数をクリアしてもいいですか？この変数を持っているすべてのユーザーと家具から消えます。この操作は元に戻せません
 
 # ==========================================================
 # CRAFTING  (29 keys)
@@ -15542,7 +15575,7 @@ builder.placement_widget.place_one=1つ置く
 builders.club.title=ビルダーズクラブ
 
 # ==========================================================
-# GAMES (SNOWSTORM & GAME CENTER)  (127 keys)
+# GAMES (SNOWSTORM & GAME CENTER)  (144 keys)
 # ==========================================================
 gamecenter.101xp_ig_dev.description_content=It Girlのきらびやかな世界へ。いちばんイケてる服を選んで、いちばん特別なパーティーに出て、頂点をめざそう！今すぐプレイ！
 gamecenter.101xp_ig_dev.description_title=ゴージャスな女の子だけに！
@@ -15671,9 +15704,26 @@ snowwar.waiting_players=プレイヤーを待っています
 snowwar.watch_video=動画を見る！
 snowwar.get_x_more_games=1コインで10ゲーム追加
 snowwar.get_x_more_games_video=動画を見て3ゲームゲット！
+snowwar.team.mode=チーム戦
+snowwar.team.description=列に並んで、チームで遊ぼう。
+snowwar.deathmatch.mode=バトルロイヤル
+snowwar.deathmatch.description=バトルロイヤルの列に並ぼう。ほかのプレイヤーは全員ライバルだよ。
+snowwar.deathmatch.play=バトルロイヤルに参加
+snowwar.deathmatch.unavailable=利用できません
+snowwar.deathmatch.unavailable.description=このホテルでは、バトルロイヤルはまだ遊べません。
+snowwar.pve.mode=雪だるま防衛
+snowwar.pve.description=雪だるまを守ろう！攻めてくるボットを倒して、6つのウェーブをすべてクリアしよう。ひとりでも、フレンドとでも遊べるよ。
+snowwar.pve.play=雪だるまを守る
+snowwar.pve.unavailable=利用できません
+snowwar.pve.unavailable.description=このホテルでは、雪だるま防衛はまだ遊べません。
+snowwar.pve.wave=ウェーブ %current% / %total%
+snowwar.pve.enemies=残りの侵入者: %count%
+snowwar.pve.win=雪だるまを守りきった！
+snowwar.pve.loss=雪だるまがやられてしまった。
+snowwar.player_wins=%name%の勝ち！
 
 # ==========================================================
-# COLLECTIBLES, HABBICONS & STARS  (405 keys)
+# COLLECTIBLES, HABBICONS & STARS  (419 keys)
 # ==========================================================
 collectibles.buy.mint.tokens=スタンプを追加購入
 collectibles.claim=賞品を受け取る
@@ -16025,6 +16075,9 @@ habbicon_collection_frank_description=内なるフランクを解き放とう！
 habbicon_collection_frank_name=フランクアイコン
 habbicon_collection_owned_description=持っているHabbiconとお気に入りのHabbicon
 habbicon_collection_owned_name=所有中＆お気に入り
+habbicon_collection_zombie_desc=ゾンビアイコン
+habbicon_collection_zombie_description=のーーーみそーーー？のーーみそーーーー！
+habbicon_collection_zombie_name=ゾンビアイコン
 habbicon_duck_angel_name=天使アヒル
 habbicon_duck_cool_name=クールアヒル
 habbicon_duck_devil_name=悪魔アヒル
@@ -16071,6 +16124,17 @@ habbicon_purchase.confirm.set_price=セット価格:
 habbicon_purchase.confirm.title=Habbiconの購入を確認
 habbicon_reward.claim=受け取る
 habbicon_reward.claimed=受け取り済み
+habbicon_zombie_bandage_name=包帯ゾンビ
+habbicon_zombie_dizzy_name=目が回るゾンビ
+habbicon_zombie_glee_name=ごきげんゾンビ
+habbicon_zombie_hungry_name=腹ぺこゾンビ
+habbicon_zombie_melt_name=とけるゾンビ
+habbicon_zombie_nobrain_name=脳みそのないゾンビ
+habbicon_zombie_panic_name=パニックゾンビ
+habbicon_zombie_rage_name=激おこゾンビ
+habbicon_zombie_terror_name=おびえるゾンビ
+habbicon_zombie_whack_name=ゾンビたたき
+habbicon_zombie_zombie_name=ゾンビ
 habbicons.collection.set_reward.title=セット完成
 habbicons.favourites.title=お気に入り
 habbicons.hud.get_more=メニューを開く
@@ -16779,7 +16843,7 @@ help.faq.categorias.text=ヘルプのカテゴリー
 help.tutorial.name.wait_while_checking=名前を確認しています。しばらくお待ちください。数秒かかることがあります。
 
 # ==========================================================
-# NOTIFICATIONS, ALERTS & DISCONNECTIONS  (370 keys)
+# NOTIFICATIONS, ALERTS & DISCONNECTIONS  (371 keys)
 # ==========================================================
 alert.close.button=閉じる
 alerts.default_title=お待ち下さい！
@@ -17087,6 +17151,7 @@ notifications.new_feature.cursed_dragon_adoption.desc=呪われたドラゴン�
 notifications.new_feature.daily_task_achievements.desc=デイリータスクのアチーブメントが登場！
 notifications.new_feature.daily_tasks.desc=デイリータスクが公開中！
 notifications.new_feature.leg_day.desc=足を動かそう！
+notifications.new_feature.mega_update.desc=近日登場：クラシッククライアントの快適さを大きく向上させるメガパッチ！
 notifications.new_feature.new_achievements.desc=新しいアチーブメントが解放されました！
 notifications.new_feature.new_wired.desc=新しいWiredが使えます！
 notifications.new_feature.recycler_return.desc=ファーニマティックが復活！
@@ -17256,7 +17321,7 @@ settings.verification_code_alert.description=<b>確認コードがちがいま�
 settings.verification_code_alert.title=確認コードがちがいます
 
 # ==========================================================
-# GENERIC UI, BUTTONS & TOOLTIPS  (99 keys)
+# GENERIC UI, BUTTONS & TOOLTIPS  (100 keys)
 # ==========================================================
 button.options=オプション
 create.room.report=この部屋を通報
@@ -17283,6 +17348,7 @@ generic.get_hc=HCに加入したい！
 generic.go_to_shop=ショップへ！
 generic.got.it=わかった
 generic.hccenter=HCセンター
+generic.is_this_trax=これってTRAX？？？ もうポゴモゴで踊りたい！
 generic.large=大
 generic.later=あとで
 generic.less=少なく
@@ -20262,7 +20328,7 @@ landing.view.xmas25sc.button=雪の結晶をつかう
 landing.view.xmas25seasoncloth.button=服を見る
 
 # ==========================================================
-# 新コンテンツ / NEW CONTENT  (269 keys)
+# 新コンテンツ / NEW CONTENT  (272 keys)
 # ==========================================================
 landing.view.sept26vbundle.header=火を消そう！
 landing.view.sept26vbundle.body=最新のバンドルで炎と戦おう！これはミニゲームにもなります。クリアすると、お部屋をレベルアップできる新しいVariable FXツールが手に入ります。
@@ -20280,6 +20346,9 @@ habbicon_toast_grumpy_name=不機嫌なトースト
 habbicon_toast_happy_name=しあわせなトースト
 habbicon_toast_sad_name=悲しいトースト
 habbicon_toast_shock_name=びっくりしたトースト
+habbicon_toast_sleep_name=ねむいトースト
+habbicon_toast_toast_name=トースト
+habbicon_toast_wink_name=ウインクするトースト
 wiredfurni.error.variable_fx.value_range=最大値は最小値より大きくしてください。
 wiredfurni.params.number_input.between=%min%から%max%の間の数字を入力してください
 wiredfurni.params.number_input.invalid=数字が正しくありません
@@ -20533,3 +20602,65 @@ raid.protection.settings.status.inactive.last=現在レイドは起きていま�
 raid.protection.settings.title=レイド対策
 raid.protection.settings.warning=好ましくないレイドが来そうだと思ったら、これをオンにしましょう。にぎやかなゲームやイベントでは、低めの感度から始めるのがおすすめです。
 raid.protection.shadow_alert.link=レイド対策を開く
+
+# ==========================================================
+# PRODUCT NAMES — extension only (yohaku.product.<product code>)  (47 keys)
+# ==========================================================
+yohaku.product.builders_club_3_days=ビルダーズクラブ 3日間
+yohaku.product.builders_club_7_days=ビルダーズクラブ 7日間
+yohaku.product.builders_club_7_days_BR=ビルダーズクラブ 7日間
+yohaku.product.builders_club_10_days=ビルダーズクラブ 10日間
+yohaku.product.builders_club_14_days=ビルダーズクラブ 14日間
+yohaku.product.builders_club_31_days=ビルダーズクラブ 31日間
+yohaku.product.loyalty_bc_31_days=ビルダーズクラブ 31日間
+yohaku.product.builders_club_1_month=ビルダーズクラブ会員
+yohaku.product.builders_club_3_months=ビルダーズクラブ 3か月
+yohaku.product.builders_club_addon_45furnis=BCアップグレード 家具+45
+yohaku.product.builders_club_addon_250furnis=BCアップグレード 家具+250
+yohaku.product.builders_club_addon_600furnis=BCアップグレード 家具+600
+yohaku.product.builders_club_internal=ビルダーズクラブ会員用のサブ商品
+yohaku.product.HABBO_CLUB_BASIC_TRYOUT=Habboクラブ 7日間お試し
+yohaku.product.HABBO_CLUB_VIP_TRYOUT=Habboクラブ 7日間お試し
+yohaku.product.HABBO_CLUB_BASIC_1_MONTH=Habboクラブ 1か月
+yohaku.product.HABBO_CLUB_VIP_1_DAY=Habboクラブ 1日
+yohaku.product.HABBO_CLUB_VIP_3_DAYS=Habboクラブ 3日
+yohaku.product.HABBO_CLUB_VIP_5_DAYS=Habboクラブ 5日
+yohaku.product.HABBO_CLUB_VIP_7_DAYS=Habboクラブ 7日
+yohaku.product.HABBO_CLUB_VIP_7_DAYS_CA=Habboクラブ 7日
+yohaku.product.HABBO_CLUB_VIP_7_DAYS_SG=Habboクラブ 7日
+yohaku.product.HABBO_CLUB_VIP_7_DAYS_US=Habboクラブ 7日
+yohaku.product.HABBO_CLUB_VIP_14_DAYS=Habboクラブ 14日
+yohaku.product.HABBO_CLUB_VIP_14_DAYS_AU=Habboクラブ 14日
+yohaku.product.HABBO_CLUB_VIP_14_DAYS_CA=Habboクラブ 14日
+yohaku.product.HABBO_CLUB_VIP_14_DAYS_UK=Habboクラブ 14日
+yohaku.product.HABBO_CLUB_VIP_14_DAYS_US=Habboクラブ 14日
+yohaku.product.HABBO_CLUB_VIP_1_MONTH=Habboクラブ 1か月
+yohaku.product.HABBO_CLUB_VIP_1_MONTH_AU=Habboクラブ 1か月
+yohaku.product.HABBO_CLUB_VIP_1_MONTH_US=Habboクラブ 1か月
+yohaku.product.HABBO_CLUB_VIP_1_MONTH_m=Habboクラブ 1か月
+yohaku.product.HC_1_MONTH_INTERNAL=Habboクラブ 1か月
+yohaku.product.HABBO_CLUB_VIP_3_MONTHS=Habboクラブ 3か月
+yohaku.product.HABBO_CLUB_VIP_3_MONTHS_m=Habboクラブ 3か月
+yohaku.product.HABBO_CLUB_VIP_6_MONTHS=Habboクラブ 6か月
+yohaku.product.HABBO_CLUB_VIP_1_YEAR=Habboクラブ 1年
+yohaku.product.HABBO_CLUB_VIP_5_YEAR=Habboクラブ 5年
+yohaku.product.HABBO_CLUB_VIP_1_MONTH_AND_160_CREDITS=Habboクラブ 1か月＋160クレジット
+yohaku.product.HC_VIP_1_MONTH_120C=Habboクラブ 1か月＋120クレジット
+yohaku.product.HC_VIP_1_MONTH_160C=Habboクラブ 1か月＋160クレジット
+yohaku.product.HABBO_CLUB_VIP_GIFT_3_MONTHS=VIP 3か月＋VIPギフトダック
+yohaku.product.DEAL_HC_1=HC 1か月
+yohaku.product.DEAL_HC_2=HC 3か月
+yohaku.product.DEAL_HC_3=HC 6か月
+yohaku.product.14hc_8crd=HC 14日間＋8クレジット
+yohaku.product.14hc_10crd=HC 14日間＋10クレジット
+
+# ==========================================================
+# TEXT WRITTEN IN THE CLIENT'S CODE — extension only (yohaku.literal.<English text>, %s = any text)  (7 keys)
+# ==========================================================
+yohaku.literal.New Habbo name=新しいHabboネーム
+yohaku.literal.Currently %s=現在の名前: %s
+yohaku.literal.Name rules=名前のルール
+yohaku.literal.You can change again in %s days.=あと%s日で再変更できます。
+yohaku.literal.You can change again in %s day.=あと%s日で再変更できます。
+yohaku.literal.Check availability=使えるか確認
+yohaku.literal.Rename pet=ペットの名前を変える
