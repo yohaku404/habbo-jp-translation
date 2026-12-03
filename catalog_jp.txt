@@ -18,7 +18,7 @@ chests|||宝箱
 catalog_shop.chests.text_0.ja=本物のコレクター必携アイテム。宝箱を使って家具を整理したり、寄付箱を作ったり、家具を展示したり、Wiredボックスと組み合わせていろんなことに使おう。
 xmas25lodge|||ダークロッジ
 catalog_shop.xmas25lodge.text_0.ja=ショップに新しく仲間入りした恒久家具シリーズをチェックしてみよう！（BCにも恒久追加）
-easter17farm|||ビゥグファームパゥク
+easter17farm|||ビッグファームパック
 catalog_shop.easter17farm.text_0.ja=ビッグファームの家具をたっぷり詰め込んだこのパックで、のどかな田舎の暮らしを楽しもう！
 catalog_shop.easter17farm.text_1.ja=HabboShopでも手に入るよ。
 catalog_shop.easter17farm.text_2.ja=<i><b><font color="#ba3733" size="16">中身はこちら：</b></i>
@@ -45,7 +45,7 @@ gaming_projectiles|||プロジェクタイル
 xmas25mode|||ゴールドモード
 catalog_shop.xmas25mode.text_0.ja=ショップに新しく仲間入りした恒久家具シリーズをチェックしてみよう！（BCにも恒久追加）
 habbo_club_desktop|||クラブ
-easter17farm2|||ビゥグファームパゥク
+easter17farm2|||ビッグファームパック
 catalog_shop.easter17farm2.text_0.ja=ビッグファームの家具をたっぷり詰め込んだこのパックで、のどかな田舎の暮らしを楽しもう！
 catalog_shop.easter17farm2.text_1.ja=HabboShopでも手に入るよ。
 catalog_shop.easter17farm2.text_2.ja=<i><b><font color="#ba3733" size="16">中身はこちら：</b></i>
@@ -58,7 +58,7 @@ room_ad|||イベント
 sept26r1|||レア：子羊のぬいぐるみ
 catalog_shop.sept26r1.text_0.ja=ふわふわ、もこもこ、手放せない。Habboならみんな、こういうかわいいものが必要だよね。
 2020_bytype|||タイプ別
-classic_habbo|||クラシゥクHabbo
+classic_habbo|||クラシックHabbo
 2020_hcexclusives|||HC限定
 club_gifts|||クラブプレゼント
 catalog_shop.club_gifts.text_0.ja=受け取れるHCプレゼントを下でチェックしよう！受け取れるようになったらすぐに受け取ってね。Habbo 2020が公開されると、HC会員は毎月プレゼントを受け取れるようになるよ。プレゼントは貯めておけないから、できるだけ早く受け取ってね！
@@ -70,7 +70,7 @@ catalog_shop.marketplace_info.text_2.ja=アイテムを購入には：マーケ�
 marketplace_offers|||オファー
 roombuild|||部屋づくり
 2020_bydesign|||デザイン別
-trax_jukebox|||ジュークボゥクス
+trax_jukebox|||ジュークボックス
 catalog_shop.trax_jukebox.text_0.ja=お部屋に音楽、欲しくない人なんていないよね？音楽は人生だから。
 catalog_shop.trax_jukebox.text_1.ja=アイテムをクリックすると詳細が見られます。
 silver_shop|||シルバーショップ
@@ -104,11 +104,11 @@ catalog_shop.set_neon.text_0.ja=いちばん楽しい家具コレクションが
 catalog_shop.set_neon.text_1.ja=アイテムをクリックすると\n詳細が見られます
 set_mode|||モード
 catalog_shop.set_mode.text_0.ja=スチールグレイの機能性と美しい曲線ライン。クールな都会の猫のように賢く、触れることができないくらいかっこいい。このデザインを選ぶのは、そんなハボ。
-set_teleports2|||テレポートボゥクス
+set_teleports2|||テレポートボックス
 catalog_shop.set_teleports2.text_0.ja=部屋から部屋へ瞬間移動！2つセットになっているので、片方をリンクさせたいお部屋に置いてね。あっという間に行けちゃうよ！
 space_landscape|||ランドスケープ
 catalog_shop.space_landscape.text_0.ja=購入する前に、バーチャルルームプレビューで好みのランドスケープデザインを試してみよう。
-set_posters|||ポスター・フラゥグ
+set_posters|||ポスター・フラッグ
 catalog_shop.set_posters.text_0.ja=お部屋のカベがちょっとさみしい？ そんなあなたはカラフルなフラッグやアーティスティックなギャラリーアイテムをどうぞ！たくさん貼ってカベを埋めちゃお。★摩天楼・ポスター(カラー・モノクロ)登場!!
 set_pixelnew|||ベース
 catalog_shop.set_pixelnew.text_0.ja=このカラフルな家具シリーズには、お部屋をスタイリッシュにして、素敵な空間を作るために必要なものが全部揃っているよ。
@@ -211,7 +211,7 @@ furni|||家具
 martketplace_my_sales|||私の出品
 hygge18furni|||デンマークのヒュッゲ
 stranded16line|||失われたジャングル
-2020_roombundles|||ルームパゥク
+2020_roombundles|||ルームパック
 pride19furni|||ハッボプライド
 aug26furni|||ハッボパパの家具！
 new_chests|||NEW：宝箱
@@ -220,7 +220,7 @@ gaming_new|||新着
 gaming_furni|||ゲーミング家具
 catalog_shop.gaming_furni.text_0.ja=Wiredの部屋にひと味加えるシンプルな家具です。基本の家具なので、動かすにはトリガー・エフェクト・条件が別に必要です！
 may25furni|||不思議のHabbo
-lympix16furni|||ハボリンピゥク
+lympix16furni|||ハボリンピック
 may26furni|||ディスコスケートの家具
 
 # ==========================================================
@@ -252,7 +252,7 @@ catalog_shop.guild_frontpage.text_2.ja=Habboグループの魅力って？
 guild_custom_furni|||グループ家具
 catalog_shop.guild_custom_furni.text_0.ja=カラー限定の新しい家具で、あなたのグループらしさを思いっきりアピールしよう。グループを選んで、そのグループカラーの家具を手に入れよう。
 catalog_shop.guild_custom_furni.text_1.ja=家具かグループを選択
-hhe24plastoline|||プラスチゥク
+hhe24plastoline|||プラスチック
 sound_fx|||サウンドエフェクト
 catalog_shop.sound_fx.text_0.ja=お部屋でこのサウンドエフェクトを組み合わせて、自分だけのビートや曲を作ろう。友達にライブを聴かせたり、Habboでバンドを結成しちゃおう！
 monkey_furni|||サル家具
@@ -380,7 +380,7 @@ catalog_shop.pet_piglet.text_0.ja=ブヒッ！泥んこ遊びが大好き！こ�
 catalog_shop.pet_piglet.text_1.ja=ペットの名前をつけよう
 catalog_shop.pet_piglet.text_2.ja=ペットの名前:
 catalog_shop.pet_piglet.text_3.ja=品種を選択:
-babypets_all|||繁殖ボゥクス
+babypets_all|||繁殖ボックス
 catalog_shop.babypets_all.text_0.ja=ペットの赤ちゃんを生むには、繁殖ボックスを手に入れて、同じ品種（同じタイプ）の大人のペットを2匹用意する必要があるよ。少なくとも1匹は自分の所有するペットである必要があるんだ。繁殖ボックスは、ペット同士をかけ合わせると消えてしまうよ。赤ちゃんの品種は20種類以上あって、レアや超レアも含まれているよ！
 pet_spider|||クモ
 catalog_shop.pet_spider.text_0.ja=夜中にお部屋で放し飼いにはできないペット。毒があって、不気味で、ゾッとするけど…：S
@@ -466,7 +466,7 @@ catalog_shop.ny2015_permeffects.text_0.ja=新登場！パーマネントエフ�
 # ==========================================================
 # ビルダーズクラブ / BUILDERS CLUB  (62 pages)
 # ==========================================================
-bc_dino15|||ハッボ・ジュラシゥク
+bc_dino15|||ハッボ・ジュラシック
 bc_executive|||エグゼクティブ
 bc_alhambra|||アルハンブラ
 bc_ancients|||古代
@@ -485,20 +485,20 @@ bc_celestial|||セレスティアル
 bc_mayan|||マヤ
 bc_bling|||ブリング
 bc_tiki|||ティキ
-bc_boutique|||ブティゥク
+bc_boutique|||ブティック
 bc_catbundle|||猫カフェ
 bc_cyber|||ネオHabbo
 bc_urban|||グランジ
 builders_upgrades|||BCアップグレード
 catalog_shop.builders_upgrades.text_0.ja=<b><font color="#d85b00" size="16">ビルダーズクラブのアップグレード</font></b><br><br><font align="justify">加入プランの<b>家具上限</b>に達したけど、<b>クラブでもっと建築を続けたい</b>？大丈夫、加入プランをパワーアップしよう！
 bc_inflatable|||エア家具
-bchc_boxes|||BC/HCボゥクス
+bchc_boxes|||BC/HCボックス
 catalog_shop.bchc_boxes.text_0.ja=新しくトレードできるBC・HCボックスが登場！ビルダーズクラブやHabboクラブの14日間・31日間の加入がついてくる、トレードや親友へのプレゼントにぴったりの家具だよ！
 bc_vikings|||バイキング
 bc_habbowood|||ハッボウッド
 bc_summerhygge_furni|||ヒュッゲ
 bc_tvstudio|||テレビスタジオ
-bc_mystics|||ミスティゥク
+bc_mystics|||ミスティック
 loyalty_bc|||ビルダーズクラブ（ダイヤモンド）
 catalog_shop.loyalty_bc.text_0.ja=<b><font color="#cc6600" size="16">ビルダーズクラブって何？</font></b><br><br>たくさんの家具でお部屋を作ってみたいと思ったことはない？それなら、ビルダーズクラブがぴったりだよ！詳しくは<a href="event:habbopages/builders-club/info">こちら</a>をクリック。
 bc_organo|||オルガノ
@@ -520,19 +520,19 @@ bc_trafficsigns|||交通標識
 bc_glass|||グラス
 bc_greek|||ギリシャ
 bc_prison|||刑務所
-bc_blocks_b|||ブロゥク
-bc_gothic|||ゴシゥク
-bc_alphabet|||アルファベットブロゥク
+bc_blocks_b|||ブロック
+bc_gothic|||ゴシック
+bc_alphabet|||アルファベットブロック
 bc_african|||サバンナ
 bc_habbo_stars|||Habboスターズ
 bc_university|||Habboユニバーシティ
 catalog_shop.bc_university.text_0.ja=ピンクからフローラル、ヒップスターシックまで。すべてのハボには、自分だけのスタイルがあるよね。
 bc_icecreamparlour|||アイスクリームパーラー
-bc_relax|||リラゥクス
+bc_relax|||リラックス
 bc_japan|||日本家具「和」
 bc_jetset|||パパラッチ
 bc_runway|||パレード
-bc_romantique|||ロマンティゥク
+bc_romantique|||ロマンティック
 
 # ==========================================================
 # 新コンテンツ / NEW CONTENT
