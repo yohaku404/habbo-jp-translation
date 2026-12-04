@@ -15723,7 +15723,7 @@ snowwar.pve.loss=雪だるまがやられてしまった。
 snowwar.player_wins=%name%の勝ち！
 
 # ==========================================================
-# COLLECTIBLES, HABBICONS & STARS  (419 keys)
+# COLLECTIBLES, HABBICONS & STARS  (433 keys)
 # ==========================================================
 collectibles.buy.mint.tokens=スタンプを追加購入
 collectibles.claim=賞品を受け取る
@@ -16027,6 +16027,20 @@ collectibles.transfer.confirm=コレクタブルをすべてMetamaskウォレッ
 collectibles.transfer.description=コレクターウォレットにあるコレクタブルを、選択したMetamaskウォレットにすべて送ります。
 collectibles.transfer.error=送信中に問題が発生しました。（エラー: %id%）
 collectibles.transfer.success=送信が完了しました
+discord.rpc.details=Habbo %hotel_id%で遊んでいます
+discord.rpc.state.hidden=非表示の部屋にいます
+discord.rpc.state.hotelview=ホテルビューにいます
+discord.rpc.state.room=%room_name%で%noun%
+discord.rpc.state.room.building=部屋作り中
+discord.rpc.state.room.chatting=おしゃべり中
+discord.rpc.state.room.chilling=まったり中
+discord.rpc.state.room.creating_wired=ワイヤード作成中
+discord.rpc.state.room.dancing=ダンス中
+discord.rpc.state.room.gaming=ゲーム中
+discord.rpc.state.room.partying=パーティー中
+discord.rpc.state.room.rpg=ロールプレイ中
+discord.rpc.state.room.trading=トレード中
+discord.rpc.state.room.working=お仕事中
 discord_activity.funny_button=Discordでハボ？この経済状況で？もう無理、抜けさせて！
 discord_activity.header.desc=あなたが本物のゲーマーだと分かりました！ *ハイタッチ* このイカれたホテルで何をしているか、友達に教えたい？
 discord_activity.header.title=HabboをDiscordに接続
@@ -20655,7 +20669,7 @@ yohaku.product.14hc_8crd=HC 14日間＋8クレジット
 yohaku.product.14hc_10crd=HC 14日間＋10クレジット
 
 # ==========================================================
-# TEXT WRITTEN IN THE CLIENT'S CODE — extension only (yohaku.literal.<English text>, %s = any text)  (7 keys)
+# TEXT WRITTEN IN THE CLIENT'S CODE -> extension only (yohaku.literal.<English text>, %s = any text)  (10 keys)
 # ==========================================================
 yohaku.literal.New Habbo name=新しいHabboネーム
 yohaku.literal.Currently %s=現在の名前: %s
@@ -20664,3 +20678,6 @@ yohaku.literal.You can change again in %s days.=あと%s日で再変更できま
 yohaku.literal.You can change again in %s day.=あと%s日で再変更できます。
 yohaku.literal.Check availability=使えるか確認
 yohaku.literal.Rename pet=ペットの名前を変える
+yohaku.literal.Reward Track=リワードトラック
+yohaku.literal.Builders Club=ビルダーズクラブ
+yohaku.literal.Temp (Wired)=一時（ワイヤード）
