@@ -21467,7 +21467,7 @@ yohaku.product.bonusbag26_3=補給バッグ3
 yohaku.product.bonusbag26_4=補給バッグ4
 
 # ==========================================================
-# TEXT WRITTEN IN THE CLIENT'S CODE -> extension only (yohaku.literal.<English text>, %s = any text)  (10 keys)
+# TEXT WRITTEN IN THE CLIENT'S CODE -> extension only (yohaku.literal.<English text>, %s = any text)  (16 keys)
 # ==========================================================
 yohaku.literal.New Habbo name=新しいHabboネーム
 yohaku.literal.Currently %s=現在の名前: %s
@@ -21479,3 +21479,9 @@ yohaku.literal.Rename pet=ペットの名前を変える
 yohaku.literal.Reward Track=リワードトラック
 yohaku.literal.Builders Club=ビルダーズクラブ
 yohaku.literal.Temp (Wired)=一時（ワイヤード）
+yohaku.literal.Copy configuration=設定をコピー
+yohaku.literal.Entrance to the game and free candies=ゲームの入り口と無料のキャンディ
+yohaku.literal.Info=情報
+yohaku.literal.Payment option 1:=支払い方法1：
+yohaku.literal.Settings 1=設定1
+yohaku.literal.Use this by typing=次のように入力して使ってね：
