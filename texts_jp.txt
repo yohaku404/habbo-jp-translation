@@ -10,7 +10,7 @@
 
 
 # ==========================================================
-# LOGIN, REGISTRATION & ACCOUNT  (279 keys)
+# LOGIN, REGISTRATION & ACCOUNT  (293 keys)
 # ==========================================================
 accountdata.data.available.button=データをダウンロード
 accountdata.data.available.description=アカウントのデータが用意できました。今すぐダウンロードするか、あとから設定画面で受け取れます。
@@ -37,10 +37,18 @@ age_verification.description=お住まいの地域の法律により、Habboで�
 age_verification.error.failed=年齢確認に失敗しました: %reason%
 age_verification.error.user_cancelled=年齢確認がキャンセルされました。もう一度ためしてください。
 age_verification.service.name.K-Id=K-ID
+age_verification.service.name.kid=K-ID
 age_verification.steps.external=ブラウザのウィンドウで確認の手続きを完了してください。
 age_verification.success.waiting.confirmation=年齢確認が完了しました。フランクからの確認を待っています
 age_verification.title=年齢確認
 apple.sign_in=Appleでログイン
+authentication.login.verified.continue=Habboへ進む！
+authentication.login.verified.error.message=ログインの承認に失敗しました
+authentication.login.verified.error.title=承認エラー
+authentication.login.verified.message=ログインを確認しました
+authentication.login.verified.title=ログインを確認しました
+authentication.untrusted.login.continue=続ける
+authentication.untrusted.login.title=安全のためアカウントがロックされました
 citizen.vip.extend.promo.button=今すぐ手に入れる！
 citizen.vip.extend.promo.caption=すごいオファー！
 citizen.vip.extend.promo.info=期間限定！HCを延長すると、1か月分の値段で2か月分もらえます！
@@ -218,6 +226,11 @@ password.too_similar_to_email=パスワードがアバター名またはメー�
 password.too_similar_to_username=パスワードがアバター名またはメールアドレスに似すぎています。別のものを試してください。
 password.user_doesnt_have_password_login=パスワードを変更するには、まずメールアドレスを設定してください。
 prereg.reward.you.received=受け取ったもの:
+profile.account_safetylock.locked=安全のためロック中
+profile.account_safetylock.verify_email=メールアドレスの確認が必要です
+profile.account_safetylocked.email_sent=ロック解除メールを送りました！
+profile.account_safetylocked.resend=ロック解除メールを再送
+profile.form.change.account_safetylock=セキュリティロック
 register.avatar.name=Habboネーム
 register.avatarname.info=4〜15文字、英字と数字が使えます
 register.avatarname.title=Habboネームを決めよう
@@ -257,6 +270,7 @@ register.room.select=下から好きな部屋を1つ選んでね:
 register.title=Habboへようこそ！
 register.tos=私は上記の利用規約とプライバシーポリシーを承諾します
 register.wait=お待ちください
+rename.error.chars=おっと！文字と数字だけにしてね。
 resolution.achievement.level=現在のレベル
 resolution.achievement.level.value=レベル%level%
 resolution.achievement.target=旧正月チャレンジの目標レベル
@@ -293,9 +307,23 @@ user.created.bundle.title=ユーザーが作ったセット
 user.ignore.fail=無視リストに入れられるハボは50人までです。もう1人追加するには、まずだれかを無視リストから外してください。
 
 # ==========================================================
-# HOTEL VIEW, LANDING PAGE & ONBOARDING  (284 keys)
+# HOTEL VIEW, LANDING PAGE & ONBOARDING  (312 keys)
 # ==========================================================
 Landing.view.pinatas.button=あけてみよう！
+avatar.widget.nux.bye=またね！
+avatar.widget.nux.catalog.help=ショップについて
+avatar.widget.nux.chat.help=チャットについて
+avatar.widget.nux.furniture.help=家具について
+avatar.widget.nux.get.gift.d1s3=家具をちょうだい
+avatar.widget.nux.get.gift.d3s3g1=コインをちょうだい！
+avatar.widget.nux.navigator.help=部屋について
+avatar.widget.nux.no.phone.number=ガイドを終わる
+avatar.widget.nux.proceed=次へ
+avatar.widget.nux.search.pets=ペットの部屋
+avatar.widget.nux.skip=スキップ
+avatar.widget.nux.skip.tour=ガイドをスキップ
+avatar.widget.nux.take.tour=ガイドを始める
+avatar.widget.nux.trading.help=トレードについて
 landing.boutiquefurni.button=ショップへ
 landing.view.HC312013.body=Habboクラブに加入すると、限定の服やヘアスタイル、毎月のプレゼント、特別な機能がつかえます。
 landing.view.bonus.rare.header=%amount%ポイントごとに%rarename%！
@@ -409,6 +437,7 @@ landingview.tab.4=HCをもらう
 landingview.tab.calendar=無料プレゼント！
 loader=はじまるよ...
 loader.waiting=もうすぐだよ！
+new.user.promo.game=It Girlのきらびやかな世界へようこそ。
 new.user.promo.quest=ヒマしてる？クリスマスの冒険に参加して、新しいフレンドを作ろう！
 new.user.promo.room=キミの部屋の準備ができたよ。見てみよう！
 new.user.promo.social=フレンドをもっと見つけて、ホテルを探検しよう！
@@ -470,15 +499,23 @@ nux.gift.dog=イヌ
 nux.gift.pig=ブタ
 nux.gift.selection.button.get=これにする
 nux.gift.selection.choose.one=無料のプレゼントを受け取ろう！
+nux.gift.selection.summary=次の中からひとつ選んでね：
 nux.gift.selection.title=プレゼントを選ぶ
 nux.local_notication.action=開く
 nux.local_notification.message=おもしろいことを見のがさないで！Habboに戻ってきてね！
+nux.no.home.room.body=ガイドツアーを始めるには、部屋を作るか、自分の部屋のどれかをホームルームに設定してください。部屋の設定から選べます！
+nux.no.home.room.title=ガイドツアーはホームルームから始まります
+nux.not.allowed.to.change.home.room=ガイドツアーが終わるまでホームルームは変更できません！
 nux.offer.noob.lobby.button=部屋に入ろう！
 nux.offer.noob.lobby.summary=部屋に入って、ほかの新人ハボに会ってみよう。
 nux.offer.old.user.button.skip=いいえ、けっこうです！
+nux.offer.old.user.button.start=ガイドを始める
 nux.offer.old.user.button.verify=確認してプレゼントをもらう
 nux.offer.old.user.summary=やあ、久しぶり！無料のプレゼントはいかが？ぼくならもらうけどね。すてきなプレゼントをたくさん用意したよ。ポイントがどっさり入った袋（そう、袋ごと！）、ハイテクなYouTubeテレビ、それにイヌ・ネコ・ブタから選べるかわいいペット。受け取るには、下で電話番号を確認するだけだよ。
 nux.offer.old.user.title=プレゼントをもらいませんか？
+nux.robot.furniplaced=わあ、インテリアのセンスあるね！ :)
+nux.terminate.confirm.text=本当にガイドをやめますか？毎日すてきなプレゼントが待ってるよ :)
+nux.terminate.confirm.title=ガイドツアーを終わる？
 onboard.what.is.hc.description=Habboクラブって？<br>Habboクラブは特別なクラブで、おしゃれな服や限定の部屋デザイン、フレンドリストの拡張など、たくさんの特典があるよ！
 onboard.what.is.hc.header=中身はもっとすごいよ！
 onboarding.button.ready=準備OK！
@@ -504,6 +541,10 @@ opening.hours.closed=まもなく本日の営業を終了させていただき�
 opening.hours.disconnected=申し訳ありませんが、ホテルとの接続が切れました。ホテルは%h%:%m%にまたオープンします。またのお越しをお待ちしております！
 opening.hours.shutdown=まもなく本日の営業を終了させていただきます。あと%m%分でホテルをクローズさせていただきます。家具やゲームチケットなどの購入、ゲームへの参加、アイテムのトレードはお控え下さい。本日もHabboホテルにお越しいただきましてありがとうございました。明日もステキな一日になりますように☆
 opening.hours.title=メンテナンスのお知らせ
+room.description.13=青はいつだって流行色。
+room.description.14=花の香りと、たっぷりのピンク。
+room.name.13=ラグーナ・ラウンジ
+room.name.14=ブロッサム・ハングアウト
 tutorial.bottom_bar_warning=このステップは部屋の中でもう一度ためしてね。
 tutorial.name_change.change=Habboネームを変更する
 tutorial.name_change.check=チェック
@@ -556,6 +597,7 @@ tutorial.step.shop.description=ここでは売っているものがすべて見�
 tutorial.step.shop.title=ショップ
 tutorial.step.subscriptions.description=ここで加入している会員の状況が見られます。HCは<b>Habboクラブ</b>のことで、加入するとたくさんの服やヘアスタイル、そのほかの特典が使えます。金色の帽子は<b>ビルダーズクラブ</b>で、たくさんの家具を借りられるほか、部屋づくりに役立つ特典が使えます。
 tutorial.step.subscriptions.title=あなたの加入状況
+twelcome.gift.email.cancel=キャンセル
 welcome.gift.close=ウィンドウを閉じる
 welcome.gift.email.cancel=キャンセル
 welcome.gift.email.edit=編集
@@ -581,7 +623,7 @@ welcome.screen.title.navigator=部屋とやりたいことを探す
 welcome.screen.title.questing=Habboホテルへようこそ！
 
 # ==========================================================
-# TOOLBAR, ME MENU & PURSE  (133 keys)
+# TOOLBAR, ME MENU & PURSE  (134 keys)
 # ==========================================================
 friendbar.find.error.text=あとでもう一度お試しください...
 friendbar.find.error.title=友達さがしの部屋に入れませんでした
@@ -711,6 +753,7 @@ toolbar.icon.tooltip.roominfo=今いる部屋の情報
 toolbar.icon.tooltip.settings=設定
 toolbar.icon.tooltip.sounds=サウンド オン/オフ
 toolbar.icon.tooltip.zoom=部屋の表示を拡大・縮小
+toolbar.identity.already_logged_in=すでにログインしています。ここをクリックしてHabboを選んでください。
 toolbar.logout=ログアウト
 toolbar.logout.cancel=キャンセル
 toolbar.logout.confirmation=本当にログアウトしますか？
@@ -718,7 +761,7 @@ toolbar.logout.ok=ログアウト
 toolbar.new_additions.notification=新着
 
 # ==========================================================
-# NAVIGATOR & ROOM BROWSER  (519 keys)
+# NAVIGATOR & ROOM BROWSER  (582 keys)
 # ==========================================================
 navigator.adcaption=人気の部屋
 navigator.alert.cannot_perm_ban=グループのメンバーは出禁にできません！
@@ -805,38 +848,100 @@ navigator.filter.input.placeholder=部屋を絞り込む
 navigator.filter.owner=オーナー
 navigator.filter.room.name=部屋の名前
 navigator.filter.tag=タグ
+navigator.flatcategory.global.AffariStanza=パック
 navigator.flatcategory.global.Agencies=エージェンシー
+navigator.flatcategory.global.AideetSécurité=ヘルプ＆安全
+navigator.flatcategory.global.AiutoSicurezza=ヘルプ＆安全
 navigator.flatcategory.global.AjudaSegurança=ヘルプ＆安全
+navigator.flatcategory.global.Appart(s)prédécoré(s)=パック
+navigator.flatcategory.global.AppartsOfficiels=公式ルーム
+navigator.flatcategory.global.ApuTurva=ヘルプ＆安全
+navigator.flatcategory.global.AyudaSeguridad=ヘルプ＆安全
 navigator.flatcategory.global.BAW:BuildersatWork=BAW : ビルダーズ・アット・ワーク
+navigator.flatcategory.global.BC=ビルダーズクラブ
 navigator.flatcategory.global.BUILDING=部屋作り＆インテリア
+navigator.flatcategory.global.Cambios=トレード
 navigator.flatcategory.global.CHAT=チャット＆おしゃべり
+navigator.flatcategory.global.ClubeLavoro=クラブ＆お仕事
 navigator.flatcategory.global.DiversãoRPGs=お楽しみ＆RPG
 navigator.flatcategory.global.Explore=さがす
+navigator.flatcategory.global.Fanisivumme=ファンサイト
+navigator.flatcategory.global.FanSayfalarımız=ファンサイト
 navigator.flatcategory.global.FANSITE=ファンサイト広場
+navigator.flatcategory.global.Fansites=ファンサイト
 navigator.flatcategory.global.GAMES=Habboゲーム
 navigator.flatcategory.global.Games=ゲーム
+navigator.flatcategory.global.GiochiAttività=ゲーム＆アクティビティ
+navigator.flatcategory.global.HabboHayat=Habboライフ
+navigator.flatcategory.global.HabboLeben=Habboライフ
+navigator.flatcategory.global.HabboLeven=Habboライフ
+navigator.flatcategory.global.HabboVida=Habboライフ
+navigator.flatcategory.global.HabboVie=Habboライフ
+navigator.flatcategory.global.Handeln=トレード
 navigator.flatcategory.global.HELP=ヘルプセンター
 navigator.flatcategory.global.HelpSafety=ヘルプ＆安全
+navigator.flatcategory.global.HilfeSicherheit=ヘルプ＆安全
+navigator.flatcategory.global.Huonepaketit=パック
+navigator.flatcategory.global.INostriFansite=ファンサイト
+navigator.flatcategory.global.Jeux=ゲーム
+navigator.flatcategory.global.JeuxdeRôles=RPG
+navigator.flatcategory.global.JeuxSponsorisés=スポンサーゲーム
 navigator.flatcategory.global.Jogos=ゲーム
+navigator.flatcategory.global.Juegos=ゲーム
+navigator.flatcategory.global.Kamerbundels=パック
 navigator.flatcategory.global.LIFE=Habboライフ
+navigator.flatcategory.global.LotesdeSala=パック
 navigator.flatcategory.global.New=新着
+navigator.flatcategory.global.nft_all_rooms=NFTルーム
+navigator.flatcategory.global.Nieuw!=新着
 navigator.flatcategory.global.NossasFã-Sites=ファンサイト
+navigator.flatcategory.global.NosSitesdeFans=ファンサイト
+navigator.flatcategory.global.Nouveautés=新着
+navigator.flatcategory.global.Novedades=新着
 navigator.flatcategory.global.Novidades=新着
+navigator.flatcategory.global.Novità=新着
+navigator.flatcategory.global.NuestrasFansites=ファンサイト
+navigator.flatcategory.global.OdaPaketler=パック
+navigator.flatcategory.global.OdaPaketleri=パック
 navigator.flatcategory.global.OFFICIAL=公式ルーム
 navigator.flatcategory.global.Official=公式
 navigator.flatcategory.global.OfficialRooms=公式ルーム
+navigator.flatcategory.global.OfficieleRPG=公式RPG
+navigator.flatcategory.global.OfficiëleKamers=公式ルーム
+navigator.flatcategory.global.OffizielleRäume=公式ルーム
+navigator.flatcategory.global.OnzeFansites=ファンサイト
 navigator.flatcategory.global.OurFansites=ファンサイト
-navigator.flatcategory.global.PARTY=パーティー
-navigator.flatcategory.global.PERSONAL=パーソナルスペース
+navigator.flatcategory.global.OyunlarveAktiviteler=ゲーム＆アクティビティ
 navigator.flatcategory.global.Packs=パック
+navigator.flatcategory.global.PARTY=パーティー
+navigator.flatcategory.global.Pelit=ゲーム
+navigator.flatcategory.global.PERSONAL=パーソナルスペース
 navigator.flatcategory.global.QuartosOficiais=公式ルーム
+navigator.flatcategory.global.Raumbündel=パック
+navigator.flatcategory.global.ResmiOdalar=公式ルーム
 navigator.flatcategory.global.REVIEWS=Habboレビュー
 navigator.flatcategory.global.RolePlaying=RPG
 navigator.flatcategory.global.RoomBundles=パック
+navigator.flatcategory.global.Ruilen=トレード
+navigator.flatcategory.global.SalasOficiales=公式ルーム
+navigator.flatcategory.global.Scambi=トレード
+navigator.flatcategory.global.SpieleundAktivitäten=ゲーム＆アクティビティ
+navigator.flatcategory.global.Staffinsuosikit=スタッフのおすすめ
+navigator.flatcategory.global.StanzeUfficiali=公式ルーム
+navigator.flatcategory.global.Takas=トレード
 navigator.flatcategory.global.TRADE=トレード
 navigator.flatcategory.global.TRADING=トレード
 navigator.flatcategory.global.Trading=トレード
-navigator.flatcategory.global.nft_all_rooms=NFTルーム
+navigator.flatcategory.global.Troc=トレード
+navigator.flatcategory.global.Trocas=トレード
+navigator.flatcategory.global.UnsereFanseiten=ファンサイト
+navigator.flatcategory.global.Uutuudet=新着
+navigator.flatcategory.global.Vaihtola=トレード
+navigator.flatcategory.global.Virallisethuoneet=公式ルーム
+navigator.flatcategory.global.VitaHabbo=Habboライフ
+navigator.flatcategory.global.Wasistneu?=新着
+navigator.flatcategory.global.YardımveGüvenlik=ヘルプ＆安全
+navigator.flatcategory.global.Yeninelervar?=新着
 navigator.flatctrls.clear=すべてクリア
 navigator.flatctrls.filter=フィルター:
 navigator.flatctrls.friends=権限のない友達 (%displayed%/%total%)
@@ -1235,13 +1340,14 @@ roomcreation.join_hc=HCに加入する
 roomcreation.max_rooms=すでに部屋の数が上限です。今ある部屋をひとつ削除すれば、新しく作れます。
 roomcreation.tiles=%tiles%タイル
 roomcreation.title=部屋を作る
-navigator.flatcategory.global.BC=ビルダーズクラブ
-navigator.flatcategory.global.Fansites=ファンサイト
-navigator.flatcategory.global.HabboVida=Habboライフ
-navigator.flatcategory.global.Trocas=トレード
+navigator.navibutton.8=イベント
+navigator.createroom.hcwarning=これらの部屋のレイアウトはHabboクラブ会員専用です！
+navigator.roomsettings.deleteroom.ok=OK
+navigator.roomsettings.flatctrls=部屋の権利を持つ人
+navigator.roomsettings.noflatctrls=この部屋の権利はまだ誰にもあげていません。
 
 # ==========================================================
-# ROOM SETTINGS, FLOOR PLAN & ROOM TOOLS  (479 keys)
+# ROOM SETTINGS, FLOOR PLAN & ROOM TOOLS  (482 keys)
 # ==========================================================
 doorbell.base.description=この部屋はロックされています。入るには呼び鈴を鳴らしてください。鳴らすと今いる部屋から出ます。
 doorbell.fail.description=ドアに出られる人がいません
@@ -1722,6 +1828,9 @@ furniture.recolor.scope.2=同じ種類の家具
 furniture.recolor.scope.3=同じ種類で同じ色の家具
 furniture.recolor.apply=適用
 inappropriatename.roomname=不適切な部屋やイベントは作れません。
+roomcompetition.xmasRoomComp.name=Habboクリスマス城
+widget.chatbubble.petrevived=%userName%が%petname%を復活させました！
+room.queue.error.queue_reset=観戦モードが設定されたため、待ち列はリセットされました。
 
 # ==========================================================
 # AVATAR EDITOR, WARDROBE & MANNEQUIN  (125 keys)
@@ -1853,7 +1962,7 @@ mannequin.widget.weartext=このコーデを自分のハボに着せますか？
 mannequin.widget.wronggender=このコーデは別の性別向けです。先に性別を変更してください。
 
 # ==========================================================
-# PROFILE, INFOSTAND & RESPECT  (287 keys)
+# PROFILE, INFOSTAND & RESPECT  (314 keys)
 # ==========================================================
 badge_leaderboard.info.achievement_level=アチーブメントレベルが高いプレイヤーです。\nアチーブメントレベルは、その人のアチーブメントバッジのレベルをすべて合計したものです。
 badge_leaderboard.info.rarity.epic=最も多くのエピックバッジを持つプレイヤーです。エピックバッジは10人以下に配布されます。
@@ -2142,9 +2251,36 @@ respect.giving.failed.caption=リスペクトできません
 respect.giving.failed.no.audience=Habboスターズ・コンテストの間は、部屋に%users%人以上いるときだけ、リスペクトで投票できます。
 respect.giving.failed.no.stage=Habboスターズ・コンテストの間は、4種類のステージ家具のどれかに乗っている人にだけ、リスペクトで投票できます。
 infostand.button.wired_inspect=調べる
+levelinfo.category.achievement=アチーブメント
+levelinfo.category.badge=バッジ
+levelinfo.category.card=カード
+levelinfo.category.furni=家具
+levelinfo.category.habbo=Habb-O
+levelinfo.category.room=部屋のホスト
+levelinfo.nextreward=次の報酬
+levelinfo.scorehint=各カテゴリーでもらえるポイントは、それより上にあるカテゴリーの合計までです。
+levelinfo.title=アバターレベルの進み具合
+levelinfo.totalscore=アバターの合計スコア
+perk.CITIZEN.description=やったね！市民になりました。おめでとう！ :)
+perk.CITIZEN.name=市民権を獲得
+perk.FULL_CHAT.description=フルチャットが使えるようになりました！みんなとおしゃべりしよう :)
+perk.FULL_CHAT.name=フルチャット解放
+perk.GIVE_GUIDE_TOURS.description=ガイドツアーを案内できるようになります。
+perk.GIVE_GUIDE_TOURS.name=ツアーガイド解放
+perk.JUDGE_CHAT_REVIEWS.description=ガーディアンの投票に参加できるようになります。
+perk.JUDGE_CHAT_REVIEWS.name=ガーディアンになろう
+perk.SAFE_CHAT.desc=セーフチャットが使えるようになりました！これでほかのHabboとおしゃべりできます。何を話そうかな？
+perk.SAFE_CHAT.description=セーフチャットが使えるようになりました！あなたの声を届けよう :)
+perk.SAFE_CHAT.name=セーフチャット解放
+perk.TRADE.description=トレードパスを手に入れました！ほかのHabboとトレードできます！
+perk.TRADE.name=トレードパス解放
+perk.USE_GIVE_TOURS.description=ガイドツアーを案内できるようになります。
+perk.USE_GIVE_TOURS.name=ツアーガイド解放
+perk.USE_GUIDE_TOOL.description=ヘルパーツールが使えるようになります。
+perk.USE_GUIDE_TOOL.name=ガイドツール解放
 
 # ==========================================================
-# FRIENDS, MESSENGER & CHAT  (214 keys)
+# FRIENDS, MESSENGER & CHAT  (215 keys)
 # ==========================================================
 chat.flood_alert=フラッド防止 %time%秒
 chat.history.button.tooltip=チャット履歴を開く
@@ -2212,6 +2348,7 @@ friendlist.mobileicon.tooltip=友達はPocketHabboを使用中です
 friendlist.no.frieds.yet=まだ友達がいません...
 friendlist.no.friends.yet=まだ友達がいません。
 friendlist.offline=オフライン
+friendlist.ok=OK
 friendlist.online=オンライン
 friendlist.remove_friend=削除
 friendlist.removefriendconfirm.title=削除の確認
@@ -2362,7 +2499,7 @@ safety.promo.widget.title=Habboの安全クイズに挑戦
 word_filter.settings.title=言葉フィルター
 
 # ==========================================================
-# GROUPS & FORUMS  (326 keys)
+# GROUPS & FORUMS  (330 keys)
 # ==========================================================
 group.admin=管理者
 group.badgepopup.body=これはHabboグループのバッジです。クリックするとグループの情報を見たり、参加したりできます。
@@ -2570,6 +2707,7 @@ groupcreation.generic.group_name.title=グループの名前
 groupcreation.generic.group_room.note=注意: 1つの部屋をグループ本部にできるのは1グループだけです。すでにほかのグループの本部になっている部屋は、上のリストに表示されません。
 groupcreation.generic.group_room.select_room=部屋を選ぶ
 groupcreation.generic.group_room.title=グループの本部にする部屋を選んでください
+groupcreation.generic.invalid_description=グループには名前とグループルームが必要です。
 groupcreation.generic.invalid_name_length=名前は3文字から30文字までにしてください。
 groupcreation.generic.invalid_name_or_room=おっと、グループには名前と本部が必要です。
 groupcreation.generic.title=グループ作成 - 基本の設定
@@ -2677,6 +2815,7 @@ messageboard.empty.subject.header=件名がありません
 messageboard.empty.subject.text=件名を入力してください
 messageboard.forum.compose.message.header=メッセージを書く
 messageboard.forum.header=フォーラム
+messageboard.forum.pages=ページ
 messageboard.last.message=最新のメッセージ
 messageboard.message.deleted.by.admin=管理者によって削除されたメッセージ
 messageboard.message.hidden.by.admin=管理者によって非表示にされたメッセージ
@@ -2690,6 +2829,8 @@ messageboard.started.by=作成者
 messageboard.thread.hidden.by.admin=管理者によって非表示にされたスレッド
 messageboard.thread.permanently.deleted.by.moderator=削除されたスレッド
 messageboard.thread.permanently.hidden.by.moderator=検閲されたスレッド
+messageboard.time.ago=前
+messageboard.unread=未読
 
 # ==========================================================
 # CATALOG, SHOP & PURCHASES  (961 keys)
@@ -3657,7 +3798,7 @@ special_items.wf15.title=Wired 15周年
 special_items.wf15.header.title=Wiredが15周年！
 
 # ==========================================================
-# INVENTORY, TRADING & RECYCLER  (366 keys)
+# INVENTORY, TRADING & RECYCLER  (374 keys)
 # ==========================================================
 ducket.limit.notifier.description=ダケットの上限%limit%に達しました。これ以上集めることもできますが、あふれた分の一部はなくなります。ダケットを使えば防げます。
 ducket.limit.notifier.title=ダケットの上限
@@ -4025,9 +4166,17 @@ inventory.marketplace.result.7=このオファーを受け取るフレンドを�
 inventory.pets.sendtoholiday.error=ペットを保養所に送れませんでした。
 recycler.broken=マシンがこわれています…\n\nまたあとで来てね！
 recycler.pat_frank=クリックしてフランクをなでる
+cnygift.received.caption=旧正月おめでとう！
+cnygift.received.message=巳年へようこそ！お祝いにサプライズギフトが届きました。中身は何かな？お年玉袋の家具を部屋に置いて、ダブルクリックして確かめてね。
+cnygift.received.subcaption=お年玉袋をもらいました！
+mystertytrophy.name.title=ミステリートロフィーボックス
+prereg.reward.confirmation.question=このアバターで事前登録の報酬を受け取りますか？（事前登録の報酬は1回しか受け取れません）
+prereg.reward.confirmation.title=事前登録の報酬
+prereg.reward.navigate=インベントリーを見てみよう！
+prereg.reward.title=事前登録の報酬
 
 # ==========================================================
-# PETS, MONSTER PLANTS & BOTS  (696 keys)
+# PETS, MONSTER PLANTS & BOTS  (1193 keys)
 # ==========================================================
 bot.skill.chatter.configuration.automatic.chat=自動チャット:
 bot.skill.chatter.configuration.chat.delay=チャットの間隔（秒）:
@@ -4624,6 +4773,364 @@ pet.type.33=翼竜
 pet.type.34=ヴェロキラプトル
 pet.type.35=ウシ
 pet.type.36=ドラゴンドッグ
+pet.vocals.0.DISOBEY.0=*やだ、それはしない*
+pet.vocals.0.DISOBEY.1=*言うことを聞かない*
+pet.vocals.0.DISOBEY.2=*やだ、それはしない*
+pet.vocals.0.DISOBEY.3=*正直どうでもいいワン*
+pet.vocals.0.DRINKING.0=*ごくごく*
+pet.vocals.0.DRINKING.1=*ぺろぺろ*
+pet.vocals.0.DRINKING.2=*ひんやり*
+pet.vocals.0.DRINKING.3=*わき水、おいしい*
+pet.vocals.0.EATING.0=もぐもぐ
+pet.vocals.0.EATING.1=*かみかみ*
+pet.vocals.0.GENERIC_HAPPY.0=*うれしい*
+pet.vocals.0.GENERIC_HAPPY.1=*しっぽぶんぶん*
+pet.vocals.0.GENERIC_HAPPY.2=*ごきげん*
+pet.vocals.0.GENERIC_HAPPY.3=*ふわふわ気分*
+pet.vocals.0.GENERIC_NEUTRAL.0=ワンワン
+pet.vocals.0.GENERIC_NEUTRAL.1=ワオーン
+pet.vocals.0.GENERIC_NEUTRAL.2=ワオオオン！
+pet.vocals.0.GENERIC_NEUTRAL.3=ワン！ワン
+pet.vocals.0.GENERIC_SAD.0=*しょんぼり*
+pet.vocals.0.GENERIC_SAD.1=*お水をさがしてる*
+pet.vocals.0.GENERIC_SAD.2=*かなしい*
+pet.vocals.0.GENERIC_SAD.3=*おもちゃをさがしてる*
+pet.vocals.0.GENERIC_SAD.4=*かなしい*
+pet.vocals.0.HUNGRY.0=*おなかぺこぺこ*
+pet.vocals.0.HUNGRY.1=*ネコでも食べちゃいそう*
+pet.vocals.0.HUNGRY.2=*チキンがほしい*
+pet.vocals.0.HUNGRY.3=*ごはん！*
+pet.vocals.0.HUNGRY.4=*ごはんちょうだい！*
+pet.vocals.0.MUTED.0=*え？*
+pet.vocals.0.MUTED.1=*しゃべれない*
+pet.vocals.0.PLAYFUL.0=*あそびたい*
+pet.vocals.0.PLAYFUL.1=*あそびたい*
+pet.vocals.0.PLAYING.0=*あそんでる*
+pet.vocals.0.SLEEPING.0=*夢を見てる*
+pet.vocals.0.SLEEPING.1=*ZZZzzzZZZZ*
+pet.vocals.0.SLEEPING.2=*うとうと*
+pet.vocals.0.THIRSTY.0=*のどがカラカラ*
+pet.vocals.0.THIRSTY.1=*お水をさがしてる*
+pet.vocals.0.THIRSTY.2=*お水ほしい*
+pet.vocals.0.TIRED.0=*つかれた*
+pet.vocals.0.TIRED.1=*くたくた*
+pet.vocals.0.TIRED.2=*寝床をさがしてる*
+pet.vocals.0.UNKNOWN_COMMAND.0=*よくわからない*
+pet.vocals.0.UNKNOWN_COMMAND.1=*わからないワン*
+pet.vocals.1.DISOBEY.0=*聞こえてるけど聞いてない*
+pet.vocals.1.DISOBEY.1=*はいはい…*
+pet.vocals.1.DISOBEY.2=*なんでそんなことするの？*
+pet.vocals.1.DISOBEY.3=*言うことを聞かない*
+pet.vocals.1.DRINKING.0=*ぺちゃぺちゃ*
+pet.vocals.1.EATING.0=*はむっ*
+pet.vocals.1.EATING.1=*うまい*
+pet.vocals.1.EATING.2=*食べてる*
+pet.vocals.1.GENERIC_HAPPY.0=www
+pet.vocals.1.GENERIC_HAPPY.1=*ゴロゴロ*
+pet.vocals.1.GENERIC_HAPPY.2=*ごきげん*
+pet.vocals.1.GENERIC_HAPPY.3=:)
+pet.vocals.1.GENERIC_NEUTRAL.0=にゃー
+pet.vocals.1.GENERIC_NEUTRAL.1=ニャー
+pet.vocals.1.GENERIC_NEUTRAL.2=にゃあ
+pet.vocals.1.GENERIC_SAD.0=*お水をさがしてる*
+pet.vocals.1.GENERIC_SAD.1=*しょんぼり*
+pet.vocals.1.GENERIC_SAD.2=*おもちゃをさがしてる*
+pet.vocals.1.HUNGRY.0=*サーモンがほしい*
+pet.vocals.1.HUNGRY.1=*イワシはいただきニャ！*
+pet.vocals.1.HUNGRY.2=*ごはんが食べたい*
+pet.vocals.1.HUNGRY.3=*ごはんをさがしてる*
+pet.vocals.1.HUNGRY.4=*ネズミを追いかけてる*
+pet.vocals.1.HUNGRY.5=*ごはんまで遊んで待ってる*
+pet.vocals.1.MUTED.0=*この恨み、忘れないニャ*
+pet.vocals.1.PLAYFUL.0=*小鳥を追いかけてる*
+pet.vocals.1.PLAYFUL.1=*あそびたい*
+pet.vocals.1.PLAYING.0=*あそんでる*
+pet.vocals.1.SLEEPING.0=*いびき*
+pet.vocals.1.SLEEPING.1=*ZZZZZZZZZ*
+pet.vocals.1.SLEEPING.2=*ZZZZzzzzzzZZZZZ*
+pet.vocals.1.THIRSTY.0=*のどがかわいた*
+pet.vocals.1.THIRSTY.1=*お水…*
+pet.vocals.1.TIRED.0=*もう寝たい*
+pet.vocals.1.UNKNOWN_COMMAND.0=*もっとていねいに扱ってほしいニャ*
+pet.vocals.1.UNKNOWN_COMMAND.1=*ワカリマセーン*
+pet.vocals.1.UNKNOWN_COMMAND.2=*なんですって？*
+pet.vocals.2.DISOBEY.0=*意味がわからない*
+pet.vocals.2.DRINKING.0=*がぶがぶ*
+pet.vocals.2.EATING.0=パクッ！*ひと飲み*
+pet.vocals.2.EATING.1=*ごはんに飛びつく*
+pet.vocals.2.GENERIC_HAPPY.0=*ニヤリ*
+pet.vocals.2.GENERIC_HAPPY.1=*ごきげん*
+pet.vocals.2.GENERIC_NEUTRAL.0=パクッ！
+pet.vocals.2.GENERIC_SAD.0=*お水をさがしてる*
+pet.vocals.2.GENERIC_SAD.1=*おもちゃをさがしてる*
+pet.vocals.2.GENERIC_SAD.2=*どんより*
+pet.vocals.2.HUNGRY.0=*もっと*
+pet.vocals.2.HUNGRY.1=*おかわり*
+pet.vocals.2.HUNGRY.2=*サーモン*
+pet.vocals.2.HUNGRY.3=*ステーキ*
+pet.vocals.2.HUNGRY.4=*ごはん！*
+pet.vocals.2.MUTED.0=*だまる*
+pet.vocals.2.PLAYFUL.0=*あそびたい*
+pet.vocals.2.PLAYING.0=*ケンカごっこしたい*
+pet.vocals.2.PLAYING.1=*あそびたい*
+pet.vocals.2.SLEEPING.0=*夢を見てる*
+pet.vocals.2.SLEEPING.1=*夢を見てる*
+pet.vocals.2.SLEEPING.2=*夢を見てる*
+pet.vocals.2.SLEEPING.3=*もう訓練はいやだ…*
+pet.vocals.2.SLEEPING.4=*夢を見てる*
+pet.vocals.2.SLEEPING.5=Zzzzzz
+pet.vocals.2.THIRSTY.0=*お水ちょうだい*
+pet.vocals.2.THIRSTY.1=*お水ちょうだい*
+pet.vocals.2.THIRSTY.2=*お水ちょうだい*
+pet.vocals.2.TIRED.0=*つかれた*
+pet.vocals.2.UNKNOWN_COMMAND.0=*？？？*
+pet.vocals.2.UNKNOWN_COMMAND.1=*？？*
+pet.vocals.3.DISOBEY.0=*やだ、しない*
+pet.vocals.3.DISOBEY.1=*どうでもいいワン*
+pet.vocals.3.DISOBEY.2=*それはやだ*
+pet.vocals.3.DISOBEY.3=*言うことを聞かない*
+pet.vocals.3.DISOBEY.4=*おでかけしてきます*
+pet.vocals.3.DRINKING.0=*ごくごく*
+pet.vocals.3.DRINKING.1=*ぺろぺろ*
+pet.vocals.3.DRINKING.2=*ひんやり*
+pet.vocals.3.DRINKING.3=*このお水、おいしい*
+pet.vocals.3.EATING.0=むしゃむしゃ
+pet.vocals.3.EATING.1=*かみかみ*
+pet.vocals.3.GENERIC_HAPPY.0=*ごきげん*
+pet.vocals.3.GENERIC_HAPPY.1=*ふわふわ気分*
+pet.vocals.3.GENERIC_HAPPY.2=*うれしい*
+pet.vocals.3.GENERIC_HAPPY.3=*うれしい*
+pet.vocals.3.GENERIC_NEUTRAL.0=ワン！ワン
+pet.vocals.3.GENERIC_NEUTRAL.1=ワオオオン！
+pet.vocals.3.GENERIC_NEUTRAL.2=ワンワン
+pet.vocals.3.GENERIC_NEUTRAL.3=ワオーン
+pet.vocals.3.GENERIC_SAD.0=*かなしい*
+pet.vocals.3.GENERIC_SAD.1=*しょんぼり*
+pet.vocals.3.GENERIC_SAD.2=*お水をさがしてる*
+pet.vocals.3.GENERIC_SAD.3=*しょんぼり*
+pet.vocals.3.GENERIC_SAD.4=*おもちゃをさがしてる*
+pet.vocals.3.HUNGRY.0=*おなかぺこぺこ*
+pet.vocals.3.HUNGRY.1=*ネコでも食べちゃいそう*
+pet.vocals.3.HUNGRY.2=*チキンがほしい*
+pet.vocals.3.HUNGRY.3=*ごはんちょうだい*
+pet.vocals.3.HUNGRY.4=*ごはん！*
+pet.vocals.3.MUTED.0=*しゃべれない*
+pet.vocals.3.MUTED.1=*え？*
+pet.vocals.3.PLAYFUL.0=*あそびたい*
+pet.vocals.3.PLAYFUL.1=*あそびたい*
+pet.vocals.3.PLAYING.0=*あそんでる*
+pet.vocals.3.SLEEPING.0=*寝てる*
+pet.vocals.3.SLEEPING.1=*ねむい*
+pet.vocals.3.SLEEPING.2=*ZZZzzzZZZZ*
+pet.vocals.3.THIRSTY.0=*のどがかわいた*
+pet.vocals.3.THIRSTY.1=*お水をさがしてる*
+pet.vocals.3.THIRSTY.2=*のどがカラカラ*
+pet.vocals.3.TIRED.0=*寝るかごをさがしてる*
+pet.vocals.3.TIRED.1=*くたくた*
+pet.vocals.3.TIRED.2=*つかれた*
+pet.vocals.3.UNKNOWN_COMMAND.0=*よくわからない*
+pet.vocals.3.UNKNOWN_COMMAND.1=*わからないワン*
+pet.vocals.3.UNKNOWN_COMMAND.2=*首をかしげる*
+pet.vocals.4.DISOBEY.0=*知らんぷり*
+pet.vocals.4.DISOBEY.1=*やだ*
+pet.vocals.4.DISOBEY.2=*やだやだ*
+pet.vocals.4.DRINKING.0=*ごくごく*
+pet.vocals.4.DRINKING.1=*ひんやり*
+pet.vocals.4.DRINKING.2=*つめたい*
+pet.vocals.4.EATING.0=*もぐもぐ*
+pet.vocals.4.GENERIC_HAPPY.0=*心がかるい*
+pet.vocals.4.GENERIC_HAPPY.1=*うきうき*
+pet.vocals.4.GENERIC_HAPPY.2=*ごきげん*
+pet.vocals.4.GENERIC_NEUTRAL.0=*のっしのっし*
+pet.vocals.4.GENERIC_NEUTRAL.1=*いい場所をさがしてる*
+pet.vocals.4.GENERIC_NEUTRAL.2=*ちょっと暑い*
+pet.vocals.4.GENERIC_SAD.0=*かなしい*
+pet.vocals.4.GENERIC_SAD.1=*しょんぼり*
+pet.vocals.4.GENERIC_SAD.2=*お水をさがしてる*
+pet.vocals.4.GENERIC_SAD.3=*ブルーな気分*
+pet.vocals.4.GENERIC_SAD.4=*おもちゃをさがしてる*
+pet.vocals.4.GENERIC_SAD.5=*かくれたい*
+pet.vocals.4.GENERIC_SAD.6=*友だちがほしい*
+pet.vocals.4.GENERIC_SAD.7=*お水をさがしてる*
+pet.vocals.4.HUNGRY.0=*ウシでも食べちゃいそう*
+pet.vocals.4.HUNGRY.1=*サーモンください*
+pet.vocals.4.HUNGRY.2=*リンゴください*
+pet.vocals.4.HUNGRY.3=*おなかぺこぺこで死にそう*
+pet.vocals.4.MUTED.0=*ひとこともしゃべらない*
+pet.vocals.4.PLAYFUL.0=*元気いっぱい*
+pet.vocals.4.PLAYFUL.1=*いい気分*
+pet.vocals.4.PLAYFUL.2=*あそびたい*
+pet.vocals.4.PLAYING.0=*あそんでる*
+pet.vocals.4.SLEEPING.0=*ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ*
+pet.vocals.4.SLEEPING.1=*ZZzzzzzzzzzZZzzzzzzzzzzZZ*
+pet.vocals.4.THIRSTY.0=*お水をさがしてる*
+pet.vocals.4.THIRSTY.1=*のどがかわいた*
+pet.vocals.4.TIRED.0=*つかれた*
+pet.vocals.4.TIRED.1=*寝る場所をさがしてる*
+pet.vocals.4.UNKNOWN_COMMAND.0=*？？*
+pet.vocals.4.UNKNOWN_COMMAND.1=*ちゃんとした仕事をちょうだい*
+pet.vocals.5.DISOBEY.0=*したくない*
+pet.vocals.5.DISOBEY.1=*やだ*
+pet.vocals.5.DISOBEY.2=*それはないと思う*
+pet.vocals.5.DRINKING.0=*ブタみたいにがぶ飲み*
+pet.vocals.5.EATING.0=*もぐもぐ*
+pet.vocals.5.GENERIC_HAPPY.0=*パーティーしたい*
+pet.vocals.5.GENERIC_HAPPY.1=*いい気分*
+pet.vocals.5.GENERIC_HAPPY.2=*絶好調*
+pet.vocals.5.GENERIC_NEUTRAL.0=*ぶらぶら*
+pet.vocals.5.GENERIC_NEUTRAL.1=*いい場所をさがしてる*
+pet.vocals.5.GENERIC_NEUTRAL.2=*ちょっと迷子*
+pet.vocals.5.GENERIC_SAD.0=*かなしい*
+pet.vocals.5.GENERIC_SAD.1=*しょんぼり*
+pet.vocals.5.GENERIC_SAD.2=*お水をさがしてる*
+pet.vocals.5.GENERIC_SAD.3=*しょんぼり*
+pet.vocals.5.GENERIC_SAD.4=*おもちゃをさがしてる*
+pet.vocals.5.GENERIC_SAD.5=*かくれる場所をさがしてる*
+pet.vocals.5.GENERIC_SAD.6=*お水！*
+pet.vocals.5.HUNGRY.0=*おなかぺこぺこ*
+pet.vocals.5.HUNGRY.1=*リンゴちょうだい*
+pet.vocals.5.HUNGRY.2=*ぷんぷん*
+pet.vocals.5.MUTED.0=*:x*
+pet.vocals.5.PLAYFUL.0=*はしゃいでる*
+pet.vocals.5.PLAYING.0=*ボールを投げてくる*
+pet.vocals.5.SLEEPING.0=ZZZZZ
+pet.vocals.5.SLEEPING.1=*森の中で寝てる*
+pet.vocals.5.SLEEPING.2=*夢を見てる*
+pet.vocals.5.THIRSTY.0=*お水をさがしてる*
+pet.vocals.5.THIRSTY.1=*お水がほしい*
+pet.vocals.5.TIRED.0=*つかれた*
+pet.vocals.5.UNKNOWN_COMMAND.0=*？？*
+pet.vocals.5.UNKNOWN_COMMAND.1=*？？？*
+pet.vocals.6.DISOBEY.0=ジャングルの王はオレだ！
+pet.vocals.6.DISOBEY.1=オレにもプライドってもんがある！
+pet.vocals.6.GENERIC_HAPPY.0=今日は月までほえたい気分！
+pet.vocals.6.GENERIC_NEUTRAL.0=たてがみ、今日もきまってる。
+pet.vocals.6.GENERIC_SAD.0=すごくかなしい…:(
+pet.vocals.6.GENERIC_SAD.1=ガオ…:(
+pet.vocals.6.GENERIC_SAD.3=サバンナが恋しい…
+pet.vocals.9.DISOBEY.1=ぜったいイヤだね！
+pet.vocals.9.DISOBEY.3=まさか本気で言ってないよね？
+pet.vocals.9.DRINKING.0=ひんやり最高！
+pet.vocals.9.EATING.1=おお、王様のごちそうだ！
+pet.vocals.9.GENERIC_HAPPY.0=なんてすてきな一日！
+pet.vocals.9.GENERIC_HAPPY.2=なにもしないでカメでいられるって最高！
+pet.vocals.9.GENERIC_NEUTRAL.0=のんびり、のんびり。
+pet.vocals.9.GENERIC_NEUTRAL.2=ビーチ行かない？自慢の腹筋を見せたいんだ…
+pet.vocals.9.GENERIC_NEUTRAL.4=なあ、流砂の上にお城を建てるのは、あんまり賢くないと思うよ…
+pet.vocals.9.GENERIC_SAD.1=なあ、今日はついてない日だよ…
+pet.vocals.9.GREET_OWNER.0=やあ！なにか変わったことあった？
+pet.vocals.9.GREET_OWNER.2=来てくれた、やった！ごはんも持ってきたよね？
+pet.vocals.9.HUNGRY.0=おなかが鳴ってる。ごはん！
+pet.vocals.9.HUNGRY.2=低血圧なんだ。ずっと食べてないとダメなの、知らなかった？
+pet.vocals.9.LEVEL_UP.0=どんどんよくなる！新しいレベルになったよ！
+pet.vocals.9.LEVEL_UP.2=やった、またレベルアップ！
+pet.vocals.9.MUTED.1=はい、この話はおしまい。
+pet.vocals.9.PLAYFUL.1=きみと遊びたいな！
+pet.vocals.9.PLAYING.0=やったー！
+pet.vocals.9.SLEEPING.0=Zzz…*夢の中* いっしょにスローダンスを…
+pet.vocals.9.SLEEPING.2=*いびき*
+pet.vocals.9.THIRSTY.1=ビーチにバーがあった気がする…行こう！
+pet.vocals.9.TIRED.0=うん、ちょっと昼寝が必要…zzz…
+pet.vocals.9.TIRED.2=*あくび* どっと疲れた！
+pet.vocals.9.UNKNOWN_COMMAND.1=なあ、落ちついてもう一回言って…わかるかもしれないし…
+pet.vocals.9.UNKNOWN_COMMAND.3=なにか言った？
+pet.vocals.10.DISOBEY.0=やだーーー！
+pet.vocals.10.DISOBEY.1=ダメ、いい子のヒヨコはそんなことしないの…
+pet.vocals.10.DISOBEY.2=ボクはかわいすぎて働けないの。
+pet.vocals.10.DRINKING.0=*ちゅるちゅる*
+pet.vocals.10.DRINKING.1=*ごくごく*
+pet.vocals.10.EATING.0=*ついばみ、ついばみ*
+pet.vocals.10.EATING.1=うん、おいしい :)
+pet.vocals.10.EATING.2=*もぐもぐ*
+pet.vocals.10.GENERIC_HAPPY.0=さいっこうの気分！ピヨピヨピヨ…
+pet.vocals.10.GENERIC_HAPPY.1=ひなたぼっこで、ふわっふわ！
+pet.vocals.10.GENERIC_HAPPY.2=ピヨーーーッ！
+pet.vocals.10.GENERIC_NEUTRAL.0=もうすぐ飛べるようになるかな？ :)
+pet.vocals.10.GENERIC_NEUTRAL.1=*ついばむ*
+pet.vocals.10.GENERIC_NEUTRAL.2=ピヨらないヒヨコは、ピヨにもならない！
+pet.vocals.10.GENERIC_SAD.0=すっごくかなしい！
+pet.vocals.10.GENERIC_SAD.1=:'(
+pet.vocals.10.GREET_OWNER.0=帰ってきた！帰ってきた！帰ってきた！
+pet.vocals.10.GREET_OWNER.1=ここだよ！ここだよ！
+pet.vocals.10.GREET_OWNER.2=*ピヨッ！* おかえり！
+pet.vocals.10.HUNGRY.0=ねえ、いいこと思いついた。ボクにごはんちょうだい！
+pet.vocals.10.HUNGRY.1=ちいさなヒヨコ、おおきな食欲！
+pet.vocals.10.HUNGRY.2=ボクがずっと大きくならなくてもいいの？ごはんちょうだい！
+pet.vocals.10.LEVEL_UP.0=*ピコーン* ボクを見て！
+pet.vocals.10.LEVEL_UP.1=*ピコーン* 勝った！
+pet.vocals.10.LEVEL_UP.2=*ピコーン* レベルアップ！
+pet.vocals.10.LEVEL_UP.3=*ピコーン* ハイタッチ！
+pet.vocals.10.MUTED.0=*くちばしを押さえる*
+pet.vocals.10.PLAYFUL.0=ねえねえ！遊ぼうよ！
+pet.vocals.10.PLAYFUL.1=チキンダンス、踊りたい人いる？
+pet.vocals.10.PLAYING.0=わーーーい！
+pet.vocals.10.PLAYING.1=*ぴょん、ぴょん*
+pet.vocals.10.SLEEPING.0=*空を飛ぶ夢を見てる*
+pet.vocals.10.SLEEPING.1=*クマみたいないびき*
+pet.vocals.10.SLEEPING.2=*Zzzz…遠くへ飛んでいく…zzzz*
+pet.vocals.10.THIRSTY.0=*のどがかわいて気を失いそう*
+pet.vocals.10.THIRSTY.1=お水…はやく…
+pet.vocals.10.THIRSTY.2=のどがかわいて羽までカサカサ…
+pet.vocals.10.TIRED.0=ふわぁぁ…
+pet.vocals.10.TIRED.1=はやく巣に帰りたい。
+pet.vocals.10.TIRED.2=*立ったまま寝そう*
+pet.vocals.10.UNKNOWN_COMMAND.0=なんにもわかんない…
+pet.vocals.10.UNKNOWN_COMMAND.1=？？？？
+pet.vocals.12.DISOBEY.0=本気で言ってないよね！
+pet.vocals.12.DISOBEY.1=それはできない
+pet.vocals.12.DISOBEY.2=きみのことは大好きだけど、それはやらない
+pet.vocals.12.DISOBEY.3=友よ、そんなこと頼まないでくれ！
+pet.vocals.12.DRINKING.0=*ずずっ*
+pet.vocals.12.DRINKING.1=*ごくごく*
+pet.vocals.12.DRINKING.2=ふぅ、いい水だ
+pet.vocals.12.EATING.0=*もぐもぐもぐ*
+pet.vocals.12.EATING.1=*むしゃむしゃ*
+pet.vocals.12.EATING.2=最高のごはん！
+pet.vocals.12.GENERIC_HAPPY.0=世界一のご主人さまだ
+pet.vocals.12.GENERIC_HAPPY.1=きみの友だちでいられて誇らしい
+pet.vocals.12.GENERIC_HAPPY.2=きみの友情がぼくのすべて
+pet.vocals.12.GENERIC_HAPPY.3=そろそろ訓練の時間かな？
+pet.vocals.12.GENERIC_HAPPY.4=:)
+pet.vocals.12.GENERIC_NEUTRAL.0=*ラララララ*
+pet.vocals.12.GENERIC_NEUTRAL.1=自由な気分
+pet.vocals.12.GENERIC_NEUTRAL.2=*考えごと*
+pet.vocals.12.GENERIC_NEUTRAL.3=*せきばらい*
+pet.vocals.12.GENERIC_NEUTRAL.4=*満足*
+pet.vocals.12.GENERIC_NEUTRAL.5=ぷしゅー
+pet.vocals.12.GENERIC_NEUTRAL.6=大空を飛んでる気分…
+pet.vocals.12.GENERIC_SAD.0=胸がかなしみでいっぱい
+pet.vocals.12.GENERIC_SAD.1=ひどい気分。どうしてだろう？
+pet.vocals.12.GENERIC_SAD.2=かなしい。ゲームでもしたら元気が出るかな？
+pet.vocals.12.GENERIC_SAD.3=:(
+pet.vocals.12.GREET_OWNER.0=こんにちは！
+pet.vocals.12.GREET_OWNER.1=よう、元気か？
+pet.vocals.12.GREET_OWNER.2=わが友よ！調子はどう？
+pet.vocals.12.GREET_OWNER.3=やあ！
+pet.vocals.12.HUNGRY.0=おやつの時間じゃない？
+pet.vocals.12.HUNGRY.1=ずっとなにも食べてない
+pet.vocals.12.HUNGRY.2=ウマ一頭でも食べられそう！でもサラダでもいいよ！
+pet.vocals.12.LEVEL_UP.0=いざ、次のレベルへ！
+pet.vocals.12.LEVEL_UP.1=おっと、レベルがひとつ上がったみたい！
+pet.vocals.12.MUTED.0=ふん！
+pet.vocals.12.MUTED.1=じゃあ、だまってるよ
+pet.vocals.12.MUTED.2=…
+pet.vocals.12.PLAYFUL.0=たいくつ。なにか楽しいことしよう！
+pet.vocals.12.PLAYFUL.1=働いてばかりで遊びがない
+pet.vocals.12.PLAYING.0=思ったより楽しい
+pet.vocals.12.PLAYING.1=すごい！*せきばらい* じゃなくて、まあね。
+pet.vocals.12.SLEEPING.0=Zzzz…
+pet.vocals.12.SLEEPING.1=Zzz…しっぽに火がついた夢…
+pet.vocals.12.SLEEPING.2=Zzz…ボーボー燃えてる…
+pet.vocals.12.SLEEPING.3=Zzz…ボクは火の番人…
+pet.vocals.12.THIRSTY.0=*ゴホッ* のどがカラカラ
+pet.vocals.12.THIRSTY.1=なにか飲みたい
+pet.vocals.12.TIRED.0=*あくび*
+pet.vocals.12.TIRED.1=ねむたーい
+pet.vocals.12.TIRED.2=一週間でも寝られそう
+pet.vocals.12.UNKNOWN_COMMAND.0=なにを言ってるのかさっぱり
+pet.vocals.12.UNKNOWN_COMMAND.1=ちょっとわからないな
+pet.vocals.12.UNKNOWN_COMMAND.2=もう少しわかりやすく言って
+pet.vocals.12.UNKNOWN_COMMAND.3=ボクの耳には、きみの言葉が届かない！
 pet.vocals.15.DISOBEY.0=イヤ〜ン。…って、ヒヒーンとかけてみた。
 pet.vocals.15.DISOBEY.1=言うとおりにしてあげたいけど、できないんだ。
 pet.vocals.15.DISOBEY.2=ほっといて。
@@ -4652,6 +5159,145 @@ pet.vocals.15.THIRSTY.0=のどがかわいた！
 pet.vocals.15.TIRED.0=もうへとへと！
 pet.vocals.15.UNKNOWN_COMMAND.0=ごめん、わからないよ！
 pet.vocals.15.UNKNOWN_COMMAND.1=なんでもいいけど、やってほしいなら日本語で言ってよ。
+pet.vocals.21.DISOBEY.0=すまないが、それをするところは見られたくない。
+pet.vocals.21.DISOBEY.1=それはHabboウェイにかなっているかね？
+pet.vocals.21.DISOBEY.2=許してほしい。愛のためなら何でもするが、それはしない。
+pet.vocals.21.DRINKING.0=*ずずっ*
+pet.vocals.21.DRINKING.1=そう…多すぎず、少なすぎず。
+pet.vocals.21.EATING.0=空の腹は、満ちた腹より満たしやすい…
+pet.vocals.21.EATING.1=よき食は、よき気をつくる。
+pet.vocals.21.EATING.2=*ポリポリ*
+pet.vocals.21.EATING.3=*むぐぐ…*
+pet.vocals.21.GENERIC_HAPPY.0=ハトがパンくずを見つけるように、しあわせがわたしを見つけた！
+pet.vocals.21.GENERIC_HAPPY.1=さあ、人に会いに行こう！新しい出会いほどすてきなものはない！
+pet.vocals.21.GENERIC_HAPPY.2=まことの友とおいしいものを食べる。それがしあわせだ！
+pet.vocals.21.GENERIC_HAPPY.3=決まりを守れば、楽しい時間と思い出がたくさんできる。
+pet.vocals.21.GENERIC_HAPPY.4=Habboウェイを守れば、Habboは花のようにきみの前で開くだろう。
+pet.vocals.21.GENERIC_NEUTRAL.0=成功は失敗と同じくらい危うい。
+pet.vocals.21.GENERIC_NEUTRAL.1=物ごとのよさが見えたとき、悪が生まれる。
+pet.vocals.21.GENERIC_NEUTRAL.2=太陽はすべてに命を与える。だが、じっと見てはならぬ。
+pet.vocals.21.GENERIC_SAD.0=わたしの中のかなしみは、バラの最後の花びらのよう。
+pet.vocals.21.GENERIC_SAD.1=わたしの喜びをちりに変える、このかなしみは何だろう？
+pet.vocals.21.GENERIC_SAD.2=今日は心が重く、魂を地面へと引っぱる。
+pet.vocals.21.GENERIC_SAD.3=今日はかなしい。世界と同じ速さで歩けていないのかもしれぬ。
+pet.vocals.21.GENERIC_SAD.4=心をひらけば、不運はない。
+pet.vocals.21.GREET_OWNER.0=こんにちは！
+pet.vocals.21.GREET_OWNER.1=よい日だね、そう思わないか？
+pet.vocals.21.GREET_OWNER.2=また会えた。きみが来ると福が来る！
+pet.vocals.21.HUNGRY.0=おなかがすいた。
+pet.vocals.21.HUNGRY.1=わが胃袋は、澄みきった心のようにからっぽだ。
+pet.vocals.21.HUNGRY.2=わが胃袋は、ペテン師の心のようにからっぽだ。
+pet.vocals.21.LEVEL_UP.0=ああ、レベルが上がった。
+pet.vocals.21.LEVEL_UP.1=レベルが上がった。光は少し近づき、そしてまた遠のいた。
+pet.vocals.21.LEVEL_UP.2=レベルアップ！
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.0=成功は失敗と同じくらい危うい。
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.1=物ごとのよさが見えたとき、悪が生まれる。
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.2=太陽はすべてに命を与える。だが、じっと見てはならぬ。
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.3=全きものになるには、まず壊れねばならぬ。
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.4=水はいちばんやさしい道を流れる。
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.5=しならぬ葦は折れる。
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.6=悪を知らずに善を知ることはできるだろうか？
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.7=人は望むことをなせる。だが、望むことを望むことはできぬ。
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.8=信念はうそよりも危うい。
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.9=世界が完璧なら、世界は存在しない。
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.10=道が分かれ道に来たら、そのまま進みなさい。
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.11=すぐれた人は言葉ひかえめに、行いでまさる。
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.12=傷のないただの石より、傷のあるダイヤモンド。
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.13=己の欲せざるところ、人に施すことなかれ。
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.14=どれだけゆっくりでもいい。止まらなければ。
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.15=友を疑うのは、友にだまされるより恥ずかしい。
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.16=知るを知るとなし、知らざるを知らずとなす。これ知るなり。
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.17=人をこえることは、人におよばないのと変わらない。
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.18=しあわせになりたいなら、追われる獣のように、いつも気を配っていなさい。
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.19=「タダのポイント」なんてない。何にでも値段があって、「タダ」のものは高くつくことが多い…
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.20=パスワードは、ゆうべ見たヘンな夢みたいなもの…ひとには言わないこと！
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.21=ルールを守ってよく遊べ。負けても、少しは勝ったことになる。
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.22=どんなときも、先人を大切に。
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.23=迷ったら考えなさい。ドラムの名人なら、こんなときどうする？
+pet.vocals.21.MONSTERPLANT_CASUAL_CHAT.24=うそはたやすい。善は、いちばんきびしい真実からしか咲かない。本当だよ！
+pet.vocals.21.MUTED.0=*沈黙*
+pet.vocals.21.PLAYFUL.0=遊ぼう。遊びは心を映すから！
+pet.vocals.21.PLAYFUL.1=何でも分けあって、楽しく遊ぼう！
+pet.vocals.21.PLAYFUL.2=何ごとにも時がある。今は遊ぶ時だ！
+pet.vocals.21.PLAYING.0=やった！
+pet.vocals.21.PLAYING.1=茶色いプラスチックの家具について俳句を詠むのと同じくらい楽しい！
+pet.vocals.21.PLAYING.2=このしあわせは、いちばん大きな不安まで照らす！
+pet.vocals.21.SLEEPING.0=Zzzz…白魚や　黒き目を明く　法の網…
+pet.vocals.21.SLEEPING.1=Zzzz…水仙や　白き障子の　とも移り…
+pet.vocals.21.SLEEPING.2=Zzz…衰ひや　歯に喰ひ当てし　海苔の砂…
+pet.vocals.21.THIRSTY.0=わが口は、さびしい砂漠のように乾いている。
+pet.vocals.21.THIRSTY.1=千の泉の水でも、このかわきはいやせぬ。
+pet.vocals.21.THIRSTY.2=のどがかわいた。
+pet.vocals.21.TIRED.0=つかれた。
+pet.vocals.21.TIRED.1=休まねば。
+pet.vocals.21.TIRED.2=ああ、今日はなんと疲れたことか。
+pet.vocals.21.UNKNOWN_COMMAND.0=きみの言葉はこんがらがっている！
+pet.vocals.21.UNKNOWN_COMMAND.1=きみの言葉は、氷山に落ちるしずくのようだ。
+pet.vocals.21.UNKNOWN_COMMAND.2=きみの考えがわからぬ。
+pet.vocals.22.DISOBEY.0=本気でオレがやると思ってる？頭がどうかしたんじゃない？そのちっちゃい頭がさ！
+pet.vocals.22.DISOBEY.1=断る！おまえの命令に従う筋合いはない！
+pet.vocals.22.DISOBEY.2=ハハッ！
+pet.vocals.22.DRINKING.0=*ずずっ*
+pet.vocals.22.EATING.0=このごはん、悪くない。
+pet.vocals.22.EATING.1=*バリバリバリ*
+pet.vocals.22.GENERIC_HAPPY.0=うれしすぎる！！
+pet.vocals.22.GENERIC_HAPPY.1=息子のトーマスが生まれたとき以来の幸せだ。
+pet.vocals.22.GENERIC_NEUTRAL.0=今日は、いかにも普通な気分。
+pet.vocals.22.GENERIC_SAD.0=かなしい。でも、変なかなしさ。ぼんやりして、形がない。
+pet.vocals.22.GREET_OWNER.0=ようこそ。
+pet.vocals.22.GREET_OWNER.1=こんにちは。
+pet.vocals.22.GREET_OWNER.2=おや、オレと過ごしたいって？おバカさんだね。
+pet.vocals.22.HUNGRY.0=ごはんをよこせ！
+pet.vocals.22.HUNGRY.1=おなかがゴロゴロ。腹ぺこか、それとも胃に穴が生まれたか。
+pet.vocals.22.HUNGRY.2=食べたい！たくさん！はちきれるまで宴だ！
+pet.vocals.22.LEVEL_UP.0=レベルが上がった。わが力は増していく！
+pet.vocals.22.LEVEL_UP.1=レベルアップ…そう…
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.0=ふたりとも信じていれば、それはうそじゃない。
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.1=うそも百回言えば真実になる。
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.2=心はそれ自体がひとつの世界。地獄を天国に、天国を地獄に変えられる。
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.3=「ノー」と言うのはだれだ？？
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.4=ほどほどなんて退屈な人のすること。人生にイエスと言え！
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.5=めまいがするほどの高みも、どん底も！ぜんぶほしい！
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.6=つかみとる力があれば、世界はおまえのものだ！
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.7=手に入るものは、ぜんぶおまえにふさわしい。だから、ぜんぶ取れ！
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.8=閉じこめようとするやつらのために、どうして望みをあきらめる？
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.9=汝の欲することをなせ。それが唯一の掟。
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.10=法の前では平等かもしれない。でも、そうやって裁かれたいやつなんている？
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.11=かくれている人に、しあわせな人はいない。
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.12=人は暗やみで育ち、光の中でだけ花ひらく。
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.13=あまい隷属より、きびしい自由がいい。
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.14=力で勝つ者は、敵の半分にしか勝っていない。
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.15=ほしいものがある？ほしいと思った、それだけで手に入れる資格がある。
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.16=今日の美しさは、明日にはだいなし。何でもそう。
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.17=自分らしく！他人のせまい考えにしばられるな。
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.18=魂と引きかえに全世界？いい取り引きだね。
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.19=他人の欲望のどれいにはならない。ましてや、他人の美徳のどれいなんて。
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.20=ねえ…タダでポイントを手に入れる方法、知ってるよ…アカウントを教えてくれればね…あと、魂も…
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.21=世界が完璧なら、ひとをだましたりしないのにな。
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.22=レアがほしい？オレの超安全なサイトにログインしなよ…
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.23=サイコロのイカサマのやり方、知りたい？
+pet.vocals.22.MONSTERPLANT_CASUAL_CHAT.24=銀行のお金を盗む一番の方法？銀行のオーナーになることさ！
+pet.vocals.22.PLAYFUL.0=遊ぼう！
+pet.vocals.22.PLAYFUL.1=なにかとんでもないことしようぜ！
+pet.vocals.22.PLAYFUL.2=弱いやつらの欲望をもてあそぼう！
+pet.vocals.22.PLAYING.0=家具を盗むより楽しい！
+pet.vocals.22.PLAYING.1=アカウントを「借りる」より楽しい！
+pet.vocals.22.PLAYING.2=友だちの家具を盗んだとき以来の楽しさだ！
+pet.vocals.22.SLEEPING.0=Zzz… イア！イア！ヨグ＝ソトース…
+pet.vocals.22.SLEEPING.1=Zzz… イア！シュブ＝ニグラス！
+pet.vocals.22.SLEEPING.2=Zzz… ふんぐるい むぐるうなふ くとぅるう るるいえ うがふなぐる ふたぐん
+pet.vocals.22.SLEEPING.3=Zzz… そう、パスワードを教えて…
+pet.vocals.22.SLEEPING.4=Zzz…
+pet.vocals.22.THIRSTY.0=のどがかわいた、すっごくかわいた。
+pet.vocals.22.TIRED.0=気を失いそうなくらい疲れた！
+pet.vocals.22.TIRED.1=*あくび* ひと晩じゅう寝てない気がする。
+pet.vocals.22.TIRED.2=疲れすぎて、なにもしたくない。
+pet.vocals.22.TIRED.3=今日はとことん、なまけたい気分。
+pet.vocals.22.UNKNOWN_COMMAND.0=何を言ってるのかまったくわからない。
+pet.vocals.22.UNKNOWN_COMMAND.1=もう一回どうぞ。
+pet.vocals.22.UNKNOWN_COMMAND.2=は？
+pet.vocals.22.UNKNOWN_COMMAND.3=は？
+pet.vocals.22.UNKNOWN_COMMAND.4=よくもそんな口がきけるな？
 pet.vocals.35.DISOBEY.0=やろうと思えばできる。でも、そういう気分じゃないんだ。
 pet.vocals.35.DISOBEY.1=さっきから同じことばかり言ってるね。
 pet.vocals.35.DISOBEY.2=それをやったら、ぼくの信念に反する。悪いけど、お断りだ。
@@ -4727,7 +5373,7 @@ cursed_dragon_adoption.adopt=引き取る
 cursed_dragon_adoption.adopted=引き取り済み
 
 # ==========================================================
-# QUESTS, DAILY TASKS & REWARD TRACK  (598 keys)
+# QUESTS, DAILY TASKS & REWARD TRACK  (599 keys)
 # ==========================================================
 calendar.day=日
 calendar.month=月
@@ -5327,6 +5973,7 @@ quest.tools.name=ツールを知ろう
 quest.anniv25_bdaypass.name=Habbo 25周年パス
 quest.anniv25_coinrush.name=コインラッシュのタスク
 quest.xmas.promo.catalog.promotion.header=今日のクリスマス家具：
+reward_track.task.notification.completed=リワードトラックのタスクを達成しました！\n\n+%points%ポイント
 
 # ==========================================================
 # ACHIEVEMENTS & BADGES  (8356 keys)
@@ -14080,7 +14727,7 @@ camera.zoom.missing.body=部屋がズームされています。写真を撮る�
 camera.zoom.missing.header=カメラは通常のズームでしか使えません。
 
 # ==========================================================
-# WIRED  (1519 keys)
+# WIRED  (1520 keys)
 # ==========================================================
 wired25anivhp.title=ゲームのヒント
 wired_transactions.notification.fail=取引に失敗しました: %reason%
@@ -15601,6 +16248,7 @@ wiredfurni.params.variables.operation.122=前の上位ビット（含まない�
 wiredmenu.error_message.7=この操作ができるのは、この変数の持ち主だけです。
 wiredmenu.variable_overview.delete_all.title=この変数をクリア
 wiredmenu.variable_overview.delete_all.desc=この変数をクリアしてもいいですか？この変数を持っているすべてのユーザーと家具から消えます。この操作は元に戻せません
+wiredfurni.params.triggered_choice=ワイヤードのエフェクトを適用する対象：
 
 # ==========================================================
 # CRAFTING  (29 keys)
@@ -15810,7 +16458,7 @@ snowwar.pve.loss=雪だるまがやられてしまった。
 snowwar.player_wins=%name%の勝ち！
 
 # ==========================================================
-# COLLECTIBLES, HABBICONS & STARS  (433 keys)
+# COLLECTIBLES, HABBICONS & STARS  (435 keys)
 # ==========================================================
 collectibles.buy.mint.tokens=スタンプを追加購入
 collectibles.claim=賞品を受け取る
@@ -16243,11 +16891,13 @@ habbicons.hud.title=ハビコン
 habbicons.no_habbicons=Habbiconが見つかりません
 habbicons.owned.description=所持しているハビコン
 habbicons.owned.title=所持済み
+nft.creditfurni.redeem.description=このアイテムには%value%エメラルドが入っています。
+nft.creditfurni.redeem.prompt=エメラルドに換えますか？
 ollectibles.set.relics_ecotron_gen_1=レリック：エコトロン第1世代 セット1
 stars.currency.name=スター
 
 # ==========================================================
-# HELP, GUIDES, QUIZ & MODERATION  (693 keys)
+# HELP, GUIDES, QUIZ & MODERATION  (699 keys)
 # ==========================================================
 bugreport.alert.title=バグを報告する前に、プライバシーポリシーと、よく知られているバグの一覧を確認してください:
 bugreport.describe_bug.placeholder=バグの内容と、起きたときになにをしていたかを書いてください。
@@ -16942,9 +17592,15 @@ talent.track.task.action.helper.GuideGroupMember1.description=公式のHabboヘ�
 talent.track.task.action.helper.GuideGroupMember1.link=Habboヘルパーの本部へ行く
 help.faq.categorias.text=ヘルプのカテゴリー
 help.tutorial.name.wait_while_checking=名前を確認しています。しばらくお待ちください。数秒かかることがあります。
+help.cfh.error.length0=何があったか教えてください。
+help.cfh.error.msgtoosh=入力された説明が短すぎます。問題を解決できるよう、もう少しくわしく書いてください。
+help.tutorial.inf=Habboホテルへようこそ！はじめるのに役立つルールをいくつか紹介します！
+help.tutorial.name.info0=名前には大文字、小文字、数字、- =?!@:. などの記号が使えます。
+alert.ambassador.warning=アンバサダーは、あなたの行動に問題があると考えています。私たちが対応する前に気をつけてください！
+mod.chatdisclaime=部屋の中の会話は、モデレーションのために確認されることがあります。
 
 # ==========================================================
-# NOTIFICATIONS, ALERTS & DISCONNECTIONS  (371 keys)
+# NOTIFICATIONS, ALERTS & DISCONNECTIONS  (372 keys)
 # ==========================================================
 alert.close.button=閉じる
 alerts.default_title=お待ち下さい！
@@ -17265,6 +17921,7 @@ notifications.purchasable_clothing_use.description=この家具はなくなり�
 notifications.text.achievement=アチーブメント「%badge_name%」を達成しました
 notifications.text.achievement.achievement_points=アチーブメントポイント: %achievement_points%
 notifications.text.achievement.congratulations=おめでとう！
+notifications.text.achievement.pixel_reward=報酬：%pixels%ピクセル
 notifications.text.achievement.reward.0=ごほうび: %pixels%ピクセル
 notifications.text.achievement.reward.1=ごほうび: %activitypoints%シーシェル
 notifications.text.achievement.reward.2=ごほうび: %activitypoints%ハート
@@ -17319,7 +17976,7 @@ perkmissing.caption=それはまだできないよ :)
 perkmissing.title=あれっ！
 
 # ==========================================================
-# SETTINGS & PREFERENCES  (99 keys)
+# SETTINGS & PREFERENCES  (102 keys)
 # ==========================================================
 settings.accountdata.account.deletion.cancel=キャンセル
 settings.accountdata.account.deletion.delete=削除
@@ -17332,7 +17989,10 @@ settings.accountdata.delete_account=アカウントを削除
 settings.accountdata.request_account_data=データをリクエスト
 settings.accountdata.title=アカウントデータ
 settings.enable.vertical.mode=縦モードを有効にする。
+settings.gameplay.prioritize_avatars=タップしたときアバターを優先する
+settings.gameplay.title=ゲームプレイ
 settings.general.audio_settings=オーディオ設定
+settings.general.chat_history_bubbles=チャット履歴に吹き出しを表示
 settings.general.clear_login=保存したログインを削除
 settings.general.confirm_ui_scale_title=インターフェースの倍率が変更されました。
 settings.general.confirm_ui_settings=このインターフェースの倍率でいいですか？%second%秒後に元に戻ります。
@@ -17999,7 +18659,7 @@ requirement.unfulfilled.citizenship_level_3=トレードするには、トレー
 trophy=トロフィー
 
 # ==========================================================
-# LANDING PROMO BUTTONS  (2425 keys)
+# LANDING PROMO BUTTONS  (2433 keys)
 # Applied via updateLocalization (proven path). Style: 見る.
 # ==========================================================
 landing.view.21adsttb.button=家具を見る！
@@ -20427,6 +21087,14 @@ landing.view.xmas25rarecrack1.button=ボックスを手に入れる
 landing.view.xmas25rarecrack1b.button=ハブブを手に入れる
 landing.view.xmas25sc.button=雪の結晶をつかう
 landing.view.xmas25seasoncloth.button=服を見る
+featured.offer.bundle26.title=ラトルスネーク・リバー・タウン
+featured.offer.xmascomeback26.title=ホリデーアイテムが復活！
+featured.offer.xmascomeback26=ホリデーアイテムが復活！
+targeted.offer.dec26_rm_dbl_tto296.desc=110ポイントの価格で220ポイントとダイヤモンドをゲット！72時間限定、ひとり3回まで。
+targeted.offer.dec26_rm_dbl_tto296.title=220ポイントが50％オフ
+landing.view.game26farm.header=サンセット・ランチがオープン！
+landing.view.game26farm.body=クエスト、報酬、動物たちがボランティアを待っています。中に入ってみよう！
+landing.view.game26farm.button=ナビゲーターを開く！
 
 # ==========================================================
 # 新コンテンツ / NEW CONTENT  (272 keys)
@@ -20799,7 +21467,7 @@ yohaku.product.bonusbag26_3=補給バッグ3
 yohaku.product.bonusbag26_4=補給バッグ4
 
 # ==========================================================
-# TEXT WRITTEN IN THE CLIENT'S CODE — extension only (yohaku.literal.<English text>, %s = any text)  (10 keys)
+# TEXT WRITTEN IN THE CLIENT'S CODE -> extension only (yohaku.literal.<English text>, %s = any text)  (10 keys)
 # ==========================================================
 yohaku.literal.New Habbo name=新しいHabboネーム
 yohaku.literal.Currently %s=現在の名前: %s
