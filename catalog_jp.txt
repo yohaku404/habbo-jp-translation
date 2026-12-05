@@ -12,7 +12,7 @@
 # ##########################################################
 
 # ==========================================================
-# ナビ・通貨・マーケット / NAV, CURRENCY & MARKET  (38 pages)
+# ナビ・通貨・マーケット / NAV, CURRENCY & MARKET  (39 pages)
 # ==========================================================
 chests|||宝箱
 catalog_shop.chests.text_0.ja=本物のコレクター必携アイテム。宝箱を使って家具を整理したり、寄付箱を作ったり、家具を展示したり、Wiredボックスと組み合わせていろんなことに使おう。
@@ -56,6 +56,7 @@ mar26sc|||NEW：DLCワールド・バッジパス！
 catalog_shop.mar26sc.text_0.ja=クエストでスターを手に入れて、DLCワールド・バッジパスに使おう！
 room_ad|||イベント
 sept26r1|||レア：子羊のぬいぐるみ
+xmas26r1|||レア：シロクマの子ども
 catalog_shop.sept26r1.text_0.ja=ふわふわ、もこもこ、手放せない。Habboならみんな、こういうかわいいものが必要だよね。
 2020_bytype|||タイプ別
 classic_habbo|||クラシックHabbo
@@ -238,6 +239,7 @@ xmas26bundle_d|||新登場：クリスマスフェアパック！
 xmas26furni|||新登場：ウィンターテーマパーク家具
 xmas26sc|||新登場：シーズンコインのアイテム！
 xmas26themepark|||新登場：テーマパークシリーズ
+catalog_shop.xmas26themepark.text_0.ja=ショップで4つのアイテムを買って、12月30日までにそれぞれのバッジを手に入れると、ボーナスでアクセサリー「巨大なプレゼントリボン」がもらえて、コレクションが完成するよ。今月はずっとショップで買えるよ！
 
 # ==========================================================
 # グループ・ゲーム・スポーツ / GROUPS, GAMES & SPORTS  (17 pages)
@@ -559,6 +561,15 @@ bc_japan|||日本家具「和」
 bc_jetset|||パパラッチ
 bc_runway|||パレード
 bc_romantique|||ロマンティック
+
+# ==========================================================
+# フロントページのバナー / FRONT PAGE BANNERS  (4 banners)
+# frontpage.<image file>=title  (same image file in every hotel)
+# ==========================================================
+frontpage.catalogue/feature_cata_hort_Ducket_xmas26.png=新登場：ダケットアイテム！
+frontpage.catalogue/feature_cata_hort_NewFurni_xmas26.png=新登場：ウィンターテーマパーク家具
+frontpage.catalogue/feature_cata_hort_feature_cata_vert_rotating_roomdeal464.png=新登場：クリスマスフェアパック！
+frontpage.catalogue/feature_cata_vert_themeparkseries_xmas26.png=新登場：テーマパークシリーズ
 
 # ==========================================================
 # 新コンテンツ / NEW CONTENT
