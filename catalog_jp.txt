@@ -234,10 +234,13 @@ may26furni|||ディスコスケートの家具
 hween26sc|||新登場：シーズンコインのアイテム！
 nov26furni|||新登場：森のサバイバル家具
 xmas16old|||なつかしのクリスマス
+catalog_shop.xmas16old.text_0.ja=過去からの贈りもの：なつかしいホリデーの家具がHabboショップにもどってきたよ…手に入るうちにゲットしよう！
 xmas26bundle|||新登場：クリスマスフェアパック！
 xmas26bundle_d|||新登場：クリスマスフェアパック！
 xmas26furni|||新登場：ウィンターテーマパーク家具
+catalog_shop.xmas26furni.text_0.ja=モノレールに、ジンジャーブレッド、キャンディケインの通り。行列ができるくらいの冬のテーマパークを作ろう！
 xmas26sc|||新登場：シーズンコインのアイテム！
+catalog_shop.xmas26sc.text_0.ja=雪がふって、クリスマスマーケットのアイテムが集めてもらえるのを待ってるよ！注意：ボーナスのお祭りポップコーンカート（コレクターズ・アソシエーション）をもらうには、1月xx日までにすべてのアイテムをレリックに変えて、4つ全部をMetaMaskかコレクターズウォレットに入れておく必要があるよ！
 xmas26themepark|||新登場：テーマパークシリーズ
 catalog_shop.xmas26themepark.text_0.ja=ショップで4つのアイテムを買って、12月30日までにそれぞれのバッジを手に入れると、ボーナスでアクセサリー「巨大なプレゼントリボン」がもらえて、コレクションが完成するよ。今月はずっとショップで買えるよ！
 
@@ -563,13 +566,19 @@ bc_runway|||パレード
 bc_romantique|||ロマンティック
 
 # ==========================================================
-# フロントページのバナー / FRONT PAGE BANNERS  (4 banners)
+# フロントページのバナー / FRONT PAGE BANNERS  (8 banners)
 # frontpage.<image file>=title  (same image file in every hotel)
+# frontpage.title:<hotel title>=title  (fallback when the image is unknown; that hotel only)
 # ==========================================================
 frontpage.catalogue/feature_cata_hort_Ducket_xmas26.png=新登場：ダケットアイテム！
 frontpage.catalogue/feature_cata_hort_NewFurni_xmas26.png=新登場：ウィンターテーマパーク家具
 frontpage.catalogue/feature_cata_hort_feature_cata_vert_rotating_roomdeal464.png=新登場：クリスマスフェアパック！
 frontpage.catalogue/feature_cata_vert_themeparkseries_xmas26.png=新登場：テーマパークシリーズ
+# Image not known yet: matched by the title text the hotel sends (frontpage.title:<title>=)
+frontpage.title:Mobis de Ano Novo=新年の家具
+frontpage.title:REGRESSO: Roupas Festivas=再登場：ホリデーの服
+frontpage.title:Pack Coleção Maravilhas do Cacau=カカオ・ワンダーコレクション・パック
+frontpage.title:NOVA Série Parque Temático=新登場：テーマパークシリーズ
 
 # ==========================================================
 # 新コンテンツ / NEW CONTENT
