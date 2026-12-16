@@ -307,7 +307,7 @@ user.created.bundle.title=ユーザーが作ったセット
 user.ignore.fail=無視リストに入れられるハボは50人までです。もう1人追加するには、まずだれかを無視リストから外してください。
 
 # ==========================================================
-# HOTEL VIEW, LANDING PAGE & ONBOARDING  (312 keys)
+# HOTEL VIEW, LANDING PAGE & ONBOARDING  (315 keys)
 # ==========================================================
 Landing.view.pinatas.button=あけてみよう！
 avatar.widget.nux.bye=またね！
@@ -397,6 +397,9 @@ landing.view.xmas26gingerbread.header=ジンジャーブレッドのドレス
 landing.view.xmas26hc.body=使いこまれた風合いと個性たっぷりの、ロフト風アイテム。新しいリフォーム家具が、Habboクラブの会員を待っています。
 landing.view.xmas26hc.button=アイテムを見る！
 landing.view.xmas26hc.header=Habboクラブのリフォーム家具
+landing.view.xmas26icm.body=ホテル中があったかく着こんで、これを目当てに行列中！ 霜でかがやくクリスタルクリアのアイスクリームメーカーが、氷みたいにきらめくコーンを作ってくれるよ。みんなが外に並ぶルームになろう。
+landing.view.xmas26icm.button=Webショップへ
+landing.view.xmas26icm.header=クリスタルクリア・アイスクリームメーカー
 landing.view.xmas26nye.body=おなじみの人気アイテムが、大みそかのためにショップに戻ってきました。新しい2027年カウントダウンで、ド派手に新年をむかえよう！
 landing.view.xmas26nye.button=定番アイテムを見る
 landing.view.xmas26nye.header=定番の年越しアイテムが復活！
@@ -2833,7 +2836,7 @@ messageboard.time.ago=前
 messageboard.unread=未読
 
 # ==========================================================
-# CATALOG, SHOP & PURCHASES  (961 keys)
+# CATALOG, SHOP & PURCHASES  (964 keys)
 # ==========================================================
 campaign.calendar.heading.day=%number%日目
 campaign.calendar.heading.product.received=おめでとう！受け取ったもの:
@@ -3064,6 +3067,8 @@ catalog.in_app_legal_content=かならず保護者や支払いをする人の許
 catalog.in_app_legal_title=購入する前にお読みください
 catalog.in_app_purchases=購入
 catalog.marketplace.cancel_failed=オファーの取り下げに失敗しました
+catalog.marketplace.add_offer=出品する
+catalog.marketplace.add_offer.empty=出品できるアイテムがありません
 catalog.marketplace.combine_uniques=LTDをまとめる
 catalog.marketplace.confirm_header=購入の確認
 catalog.marketplace.confirm_higher_header=先に買われてしまいました！今は新しい価格で出ています。
@@ -3351,6 +3356,7 @@ featured.offer.xmas26ducket.title=新登場：ダケットアイテム！
 featured.offer.xmas26empenguin.title=エメラルドペンギン
 featured.offer.xmas26furni.title=新登場：冬のテーマパーク家具
 featured.offer.xmas26hc.title=Habboクラブのリフォーム家具
+featured.offer.xmas26icm.title=クリスタルクリア・アイスクリームメーカー
 featured.offer.xmas26r1.title=レア：シロクマの子ども
 featured.offer.xmas26r2.title=レア：ミニチュア・メリーゴーランド
 featured.offer.xmas26r3.title=レア：トナカイのふわふわマフラー
@@ -16458,7 +16464,7 @@ snowwar.pve.loss=雪だるまがやられてしまった。
 snowwar.player_wins=%name%の勝ち！
 
 # ==========================================================
-# COLLECTIBLES, HABBICONS & STARS  (435 keys)
+# COLLECTIBLES, HABBICONS & STARS  (441 keys)
 # ==========================================================
 collectibles.buy.mint.tokens=スタンプを追加購入
 collectibles.claim=賞品を受け取る
@@ -16512,6 +16518,10 @@ collectibles.set.2026_monthly_rewards_1=2026年マンスリーリワード テ�
 collectibles.set.2026_monthly_rewards_2=2026年マンスリーリワード ティア2
 collectibles.set.2026_monthly_rewards_3=2026年マンスリーリワード ティア3
 collectibles.set.2026_monthly_rewards_4=2026年マンスリーリワード ティア4
+collectibles.set.2027_monthly_rewards_1=2027年マンスリーリワード ティア1
+collectibles.set.2027_monthly_rewards_2=2027年マンスリーリワード ティア2
+collectibles.set.2027_monthly_rewards_3=2027年マンスリーリワード ティア3
+collectibles.set.2027_monthly_rewards_4=2027年マンスリーリワード ティア4
 collectibles.set.25th_anniversary_inflatables=Habbo 25周年 ビニール家具
 collectibles.set.2nd_anniversary_blue=2周年：ブルーアイテム
 collectibles.set.2nd_anniversary_clothes=2周年：ウェア
@@ -16599,6 +16609,7 @@ collectibles.set.keychar_collection=キーホルダー
 collectibles.set.kryptomon_2023=クリプトモン2023
 collectibles.set.last_ice_of_winter=冬の最後のひと吹き
 collectibles.set.limited_editions_2022_2023=限定版2022-2023
+collectibles.set.limited_edition_merch=限定版グッズ
 collectibles.set.lost_monkey=迷子のサル
 collectibles.set.lunar_new_year_2025=旧正月2025
 collectibles.set.lunar_new_year_2026=旧正月2026
@@ -16607,6 +16618,7 @@ collectibles.set.maudes_marshmellow_set=モードのマシュマロコレクシ�
 collectibles.set.maudes_mini_world=モードのミニワールド
 collectibles.set.neon_nightmare=ネオン・ナイトメア
 collectibles.set.nftc_furni=NFTC家具
+collectibles.set.nordic_geometry=ノルディック・ジオメトリー
 collectibles.set.nye_2024=ニューイヤー2024
 collectibles.set.questionable_assets=あやしい資産
 collectibles.set.rainbow_party=レインボーパーティー
@@ -17600,7 +17612,7 @@ alert.ambassador.warning=アンバサダーは、あなたの行動に問題が�
 mod.chatdisclaime=部屋の中の会話は、モデレーションのために確認されることがあります。
 
 # ==========================================================
-# NOTIFICATIONS, ALERTS & DISCONNECTIONS  (372 keys)
+# NOTIFICATIONS, ALERTS & DISCONNECTIONS  (373 keys)
 # ==========================================================
 alert.close.button=閉じる
 alerts.default_title=お待ち下さい！
@@ -17801,6 +17813,7 @@ notification.moderation.dsa.disclaimer=これは、適用される法律にも�
 notification.moderation.evidence.heading=通報されたあなたの会話履歴：
 notification.moderation.evidence.retention=（会話履歴はここで6か月間確認できます。）
 notification.moderation.evidence.review=スタッフが通報された会話を確認する際、判断に影響した追加の内容が見つかっている場合があります。
+notification.moderation.ip.ban.reason=このIPアドレスからのアクセスは一時的にブロックされています。
 notification.moderation.kick.message={reason}により部屋から追い出されました。これは{sanctionSource}によって検出され、追い出しは人のモデレーターが判断しました。6か月以内に{link}で異議を申し立てられます。
 notification.moderation.mute.expired.message=以前、{reason}により口にチャックされていました。これは{sanctionSource}によって検出され、口にチャックは{decidedBy}判断されました。6か月以内に{link}で異議を申し立てられます。
 notification.moderation.mute.message={reason}により、{expiryDate}まで口にチャックされました。これは{sanctionSource}によって検出され、口にチャックは{decidedBy}判断されました。6か月以内に{link}で異議を申し立てられます。
@@ -18659,7 +18672,7 @@ requirement.unfulfilled.citizenship_level_3=トレードするには、トレー
 trophy=トロフィー
 
 # ==========================================================
-# LANDING PROMO BUTTONS  (2433 keys)
+# LANDING PROMO BUTTONS  (2435 keys)
 # Applied via updateLocalization (proven path). Style: 見る.
 # ==========================================================
 landing.view.21adsttb.button=家具を見る！
@@ -21092,6 +21105,8 @@ featured.offer.xmascomeback26.title=ホリデーアイテムが復活！
 featured.offer.xmascomeback26=ホリデーアイテムが復活！
 targeted.offer.dec26_rm_dbl_tto296.desc=110ポイントの価格で220ポイントとダイヤモンドをゲット！72時間限定、ひとり3回まで。
 targeted.offer.dec26_rm_dbl_tto296.title=220ポイントが50％オフ
+targeted.offer.dec26_rm_dbl_tto297.desc=110ポイントの価格で220ポイントとダイヤモンドをゲット！48時間限定、ひとり3回まで。
+targeted.offer.dec26_rm_dbl_tto297.title=220ポイントが50％オフ
 landing.view.game26farm.header=サンセット・ランチがオープン！
 landing.view.game26farm.body=クエスト、報酬、動物たちがボランティアを待っています。中に入ってみよう！
 landing.view.game26farm.button=ナビゲーターを開く！
